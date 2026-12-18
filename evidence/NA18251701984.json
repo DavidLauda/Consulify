@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-3583530770/01/detail",
+  "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/12",
+  "method": "Registri kosmetik publik BPOM ditelusuri dengan nomor notifikasi, status Berlaku, dan rentang tanggal kedaluwarsa satu hari. Nama, merek, dan ukuran dicocokkan dengan sumber produk.",
+  "registry_filters": {
+    "product_register": "NA18251701984",
+    "status": "Berlaku",
+    "expire_date_start": "2028-06-15",
+    "expire_date_end": "2028-06-15"
+  },
+  "registration": {
+    "PRODUCT_REGISTER": "NA18251701984",
+    "PRODUCT_NAME": "Holyshield Watery Sunscreen Gel SPF 50+ PA++++",
+    "PRODUCT_BRANDS": "SOMETHINC",
+    "PRODUCT_PACKAGE": "Tube, Dus 25 g, Tube, Dus 50 g",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2025-06-16",
+    "PRODUCT_EXPIRED": "2028-06-15",
+    "CATEGORY": "Kosmetika"
+  },
+  "inci_source_name": "Watsons Indonesia",
+  "inci_source_url": "https://www.watsons.co.id/id/somethinc-holyshield-uv-watery-sunscreen-gel-spf-50-pa-50g/p/BP_66320",
+  "manufacturer_source_url": "https://www.somethinc.com/en/product/detail/holyshield-watery-sunscreen-gel-spf-50-pa",
+  "manufacturer_inci": "Water, Dibutyl Adipate, Propanediol, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Polymethylsilsesquioxane, Ethylhexyl Triazone, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol, Coco-Caprylate/Caprate, Caprylyl Methicone, Diethylhexyl Butamido Triazone, Glycerin, Butylene Glycol, 1,2-Hexanediol, Caesalpinia Spinosa Fruit Extract, Helianthus Annuus (Sunflower) Sprout Extract, Allantoin, Tocopherol, Pentylene Glycol, Behenyl Alcohol, Poly C10-30 Alkyl Acrylate, Propylene Glycol, Polyglyceryl-3 Methylglucose Distearate, Decyl Glucoside, Tromethamine, Hydroxyacetophenone, Carbomer, Polyacrylate Crosspolymer-6, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Sodium Stearoyl Glutamate, Ethylhexylglycerin, Phenoxyethanol, Xanthan Gum, Methyl Diisopropyl Propionamide, Sodium Benzoate, Fragrance (Parfum).",
+  "notes": "INCI Watsons untuk nomor BPOM yang sama dengan situs merek. Ukuran 50 g mengikuti BPOM dan Watsons. Usia 18 mengikuti lingkup demo. Tag all berarti dipertimbangkan untuk empat tipe kulit."
+}

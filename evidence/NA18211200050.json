@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-307491/01/detail",
+  "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/12",
+  "method": "Registri kosmetik publik BPOM ditelusuri dengan nomor notifikasi, status Berlaku, dan rentang tanggal kedaluwarsa satu hari. Nama, merek, dan ukuran dicocokkan dengan sumber produk.",
+  "registry_filters": {
+    "product_register": "NA18211200050",
+    "status": "Berlaku",
+    "expire_date_start": "2029-09-05",
+    "expire_date_end": "2029-09-05"
+  },
+  "registration": {
+    "PRODUCT_REGISTER": "NA18211200050",
+    "PRODUCT_NAME": "Low pH Gentle Jelly Cleanser",
+    "PRODUCT_BRANDS": "SOMETHINC",
+    "PRODUCT_PACKAGE": "Tube, 100 mL (ukuran yang diperiksa)",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2026-09-06",
+    "PRODUCT_EXPIRED": "2029-09-05",
+    "CATEGORY": "Kosmetika"
+  },
+  "inci_source_name": "GAMAL Men (retailer Indonesia)",
+  "inci_source_url": "https://gamal.men/produk/somethinc-low-ph-gentle-jelly-cleanser-100ml",
+  "manufacturer_source_url": "https://www.somethinc.com/id/product/detail/low-ph-gentle-jelly-cleanser",
+  "manufacturer_inci": "Water, Potassium Laureth Phosphate, Glycerin, Potassium Cocoyl Glutamate, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Butylene Glycol, Centella Asiatica Leaf Water, Caprylic/Capric Triglyceride, Aspartic Acid, Caprylyl Glycol, Sodium Cocoyl Glutamate, 1,2-Hexanediol, Lauryl Hydroxysultaine, Coco-Glucoside, Polyglyceryl-10 Laurate, Polyglyceryl-10 Myristate, Glyceryl Caprylate, Melaleuca Alternifolia (Tea Tree) Leaf Oil, Sodium Cocoyl Isethionate, Disodium EDTA, Calendula Officinalis Flower Extract, Mentha Piperita (Peppermint) Oil, Quillaja Saponaria Bark Extract, Artemisia Capillaris Extract.",
+  "notes": "Retailer menampilkan INCI, ukuran, dan nomor BPOM yang sama dengan registri. Halaman merek mendukung identitas produk, dan formula merujuk varian 100 mL. Usia 18 mengikuti lingkup demo. Tag all berarti dipertimbangkan untuk empat tipe kulit."
+}

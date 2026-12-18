@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-3583192010/01/detail",
+  "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/12",
+  "method": "Registri kosmetik publik BPOM ditelusuri dengan nomor notifikasi, status Berlaku, dan rentang tanggal kedaluwarsa satu hari. Nama, merek, dan ukuran dicocokkan dengan sumber produk.",
+  "registry_filters": {
+    "product_register": "NA18221701516",
+    "status": "Berlaku",
+    "expire_date_start": "2028-07-29",
+    "expire_date_end": "2028-07-29"
+  },
+  "registration": {
+    "PRODUCT_REGISTER": "NA18221701516",
+    "PRODUCT_NAME": "Hydrasoothe Sunscreen Gel SPF 45 PA ++++",
+    "PRODUCT_BRANDS": "AZARINE",
+    "PRODUCT_PACKAGE": "Tube, 110 mL (ukuran yang diperiksa)",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2025-07-30",
+    "PRODUCT_EXPIRED": "2028-07-29",
+    "CATEGORY": "Kosmetika"
+  },
+  "inci_source_name": "Watsons Indonesia",
+  "inci_source_url": "https://www.watsons.co.id/id/azarine-azarine-hydrashoothe-sunscreen-gel-spf45%25C2%25A0pa%25C2%25A0-%25C2%25A0110ml/p/BP_43670",
+  "manufacturer_source_url": "https://azarinecosmetic.com/a/azarine-hydrasoothe-sunscreen-gel-hadir-lebih-besar-formula-and-tekstur",
+  "manufacturer_inci": "Aqua, Glycerin, Propanediol, Ethylhexyl Methoxycinnamate, Butyl Methoxydibenzoylmethane, Cucumis Sativus (Cucumber) Fruit Extract, Octocrylene, Butylene Glycol, Aloe Barbadensis Leaf Juice, Polymethyl Methacrylate, Portulaca Oleracea Extract, Sodium Hyaluronate, Camellia Sinensis Leaf Extract, Ectoin, Phenoxyethanol, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Royal Jelly, Centella Asiatica Extract, Allantoin, Panthenol, Resveratrol, Lecithin, Disodium EDTA.",
+  "notes": "Formula Watsons khusus kemasan 110 mL dengan NIE yang sama. Formula 50 mL pada sumber publik bervariasi dan tetap tidak diimpor. Tag tipe mengikuti deskripsi retailer. Usia 18 mengikuti lingkup demo."
+}

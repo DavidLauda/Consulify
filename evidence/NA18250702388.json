@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-10-25",
+  "source_url": "https://cekbpom.pom.go.id/all-produk?query=NA18250702388",
+  "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/all",
+  "method": "Pencarian publik read-only; nomor, nama varian, merek, status dan tanggal dicocokkan.",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18250702388",
+    "PRODUCT_NAME": "Gentle Skin Cleanser",
+    "PRODUCT_BRANDS": "CETAPHIL",
+    "PRODUCT_PACKAGE": "Botol,  59 mL, Botol,  118 mL, Botol,  236 mL, Botol Pump,  473 mL, Botol Pump,  1000 mL",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2025-09-25",
+    "PRODUCT_EXPIRED": "2028-09-24",
+    "PRODUCT_UPDATE": "2026-03-10",
+    "REGISTRAR": "GALDERMA INDONESIA HEALTHCARE, PT",
+    "CATEGORY": "Kosmetika"
+  },
+  "manufacturer_source_url": "https://www.cetaphil.co.id/cleansers/cetaphil-gentle-skin-cleanser/9318637072377.html",
+  "manufacturer_inci": "Aqua, Glycerin, Cetearyl Alcohol, Panthenol, Niacinamide, Pantolactone, Xanthan Gum, Sodium Cocoyl Isethionate, Sodium Benzoate, Citric Acid.",
+  "notes": "Formula produsen FIL.1747.V00. INCI retailer dapat berbeda (formula lama); utamakan kemasan terbaru. Nomor ditemukan lewat BPOM, bukan teks situs produsen."
+}

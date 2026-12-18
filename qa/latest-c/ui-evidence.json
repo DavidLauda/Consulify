@@ -1,0 +1,86 @@
+{
+  "contract": "../design-contract.md; local Streamlit tool, upload + six questions + explicit simulation + partial outputs. Scope: rendered UI and keyboard, not full accessibility compliance or model evaluation.",
+  "targetViewports": [
+    "1440x900",
+    "390x844",
+    "768x1024",
+    "375x812"
+  ],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "Scoped checks: named visible controls, one h1, no positive tabindex, sampled CSS contrast, visible checkbox focus, keyboard upload, radio arrows, skin dropdown, age arrows, Tab sequence, Space toggles and Enter submit. Browser main run 80/80; loading/radio supplemental 4/4; upload-size boundary checks 4/4. Axe-core, screen reader and zoom remain untested; see ../REPORT_JALUR_C.md."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "No horizontal overflow in eight empty/result audits across all four widths. Manually inspected screenshots show stacked mobile form/results, long product names wrapping, and unavailable metric wrapping fully. Latest local loading layout-shift observations exceed 0.1 on 375px and 768px and are separately reported as a performance finding."
+  },
+  "contentStates": {
+    "loading": {
+      "status": "pass",
+      "evidence": "loading-controlled.png and loading-results.json show progress text then results with a 2-second simulation-only QA delay; not a performance measurement. Normal main run also observed script running."
+    },
+    "empty": {
+      "status": "pass",
+      "evidence": "desktop-empty.png and mobile empty captures; upload guidance and Analisis disabled without a photo."
+    },
+    "error": {
+      "status": "pass",
+      "evidence": "Dark/small/corrupt images and missing acne.pt rejected; local recovery text shown; stale results removed. desktop-invalid-image.png and desktop-missing-model.png. Exact 10 MB/20 MP accepted; 10,000,001 bytes and 20,005,000 pixels rejected in limits-results.json."
+    },
+    "partial": {
+      "status": "pass",
+      "evidence": "desktop-partial.png and 390-metrics.png show missing optional outputs explicitly; unavailable area remains None, not zero. Model contract missing/failing optional branches tested with stubs only."
+    },
+    "success": {
+      "status": "pass",
+      "evidence": "desktop-result.png and 390-routine.png show explicit simulation, summary, real catalog candidates, source links and reasons. No-candidate cleanser state captured separately."
+    },
+    "permission": {
+      "status": "not-applicable",
+      "reason": "Local app has no account, camera capture or OS permission flow. User intentionally chooses a file in the native browser picker, which was exercised with Enter."
+    }
+  },
+  "renderedEvidence": [
+    {
+      "viewport": "1440x900",
+      "artifact": "desktop-partial.png",
+      "observation": "Simulation and partial labels visible, missing metric wraps without ellipsis; desktop summary readable."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "390-routine.png",
+      "observation": "Long product names, source links and per-product reasons wrap inside the narrow content area."
+    },
+    {
+      "viewport": "768x1024",
+      "artifact": "768-result.png",
+      "observation": "Tablet result and partial status fit the content width; no horizontal overflow detected."
+    },
+    {
+      "viewport": "375x812",
+      "artifact": "375-result.png",
+      "observation": "Narrow mobile result heading and warnings wrap; stacked layout stays within viewport."
+    },
+    {
+      "viewport": "1440x900",
+      "artifact": "loading-controlled.png",
+      "observation": "Spinner text captured using isolated QA harness with explicit synthetic delay."
+    }
+  ],
+  "limits": [
+    "No real model inference or accuracy validation",
+    "Axe-core and screen-reader checks pending",
+    "Visual pixel regression INCONCLUSIVE",
+    "Local layout-shift findings pending production follow-up"
+  ],
+  "checkedSourceHashes": {
+    "app/app.py": "9070c319864684c600330d90da187584e10828a033648713833827dec52299b6",
+    "app/pipeline.py": "c78c5994fd38458e0220929bee46ee9e6b83338a3b590d61ae6d3b81b54ca796",
+    "app/pipeline_dummy.py": "c2eab4c535498518e35d330c683595653af99d56d3fb8b54c37307a673cab434",
+    "app/model_config.json": "b53213e55aa59fecdb09c24d79888605306d54d19ffabeeb1abc6d039b80a284",
+    ".streamlit/config.toml": "5cf2a5fa16a1c0a86e053023866dae128189521a999ec33a750b9105332a6fb9",
+    "requirements.txt": "df29bf4ebe99b13fd83de720608ea5c040f21e3ba3176212985732204b6ddaa8",
+    "qa/verify_ui.cjs": "ff9aeaa2207418891efd693db677088cf79d40f6b403516fdda1cdd1f056bdb6",
+    "qa/browser_helpers.cjs": "fba1e6d0e9e37bb2f63c5bc6c988435b9619db1ea3af095c8f32cce7bd801568"
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "startedAt": "2026-10-25T15:59:53.903Z",
+  "baseURL": "http://127.0.0.1:8502",
+  "tests": [
+    "desktop-empty: visible controls have names",
+    "desktop-empty: sampled text contrast",
+    "desktop-empty: heading and tabindex structure",
+    "desktop-empty: no horizontal overflow",
+    "empty: Analisis disabled",
+    "six-question form present",
+    "keyboard: Enter opens upload chooser and enables Analisis",
+    "result: explicit simulation label",
+    "desktop-result: visible controls have names",
+    "desktop-result: sampled text contrast",
+    "desktop-result: heading and tabindex structure",
+    "desktop-result: no horizontal overflow",
+    "form: 3. Sedang hamil=true",
+    "pregnant: deferred treatment and message",
+    "form: 3. Sedang hamil=false",
+    "form: 4. Sedang menyusui=true",
+    "breastfeeding: deferred treatment and message",
+    "form: 4. Sedang menyusui=false",
+    "form: 5. Kulit mudah iritasi atau perih=true",
+    "sensitive: rule warning and exclusions",
+    "form: 5. Kulit mudah iritasi atau perih=false",
+    "allergy: alternative cleanser excludes niacinamide",
+    "high acne: basics and consultation message",
+    "pigmentation: fixed area and sunscreen",
+    "partial: both optional outputs unknown, never zero",
+    "catalog: no-match state has recovery text",
+    "error: dark.png rejected with recovery",
+    "error: dark.png does not retain old results",
+    "error: small.png rejected with recovery",
+    "error: small.png does not retain old results",
+    "error: broken.png rejected with recovery",
+    "error: broken.png does not retain old results",
+    "model: missing required weights error without simulation fallback",
+    "390-empty: visible controls have names",
+    "390-empty: sampled text contrast",
+    "390-empty: heading and tabindex structure",
+    "390-empty: no horizontal overflow",
+    "390-result: visible controls have names",
+    "390-result: sampled text contrast",
+    "390-result: heading and tabindex structure",
+    "390-result: no horizontal overflow",
+    "keyboard 1: checkbox focus",
+    "keyboard 1: Space toggles checked state",
+    "keyboard 2: checkbox focus",
+    "keyboard 2: Space toggles checked state",
+    "keyboard 3: checkbox focus",
+    "keyboard 3: Space toggles checked state",
+    "keyboard 4: checkbox focus",
+    "keyboard 4: Space toggles checked state",
+    "keyboard 5: checkbox focus",
+    "keyboard 5: Space toggles checked state",
+    "keyboard: Tab follows pregnancy to breastfeeding",
+    "keyboard: Tab reaches sensitivity",
+    "keyboard: Tab reaches allergy input",
+    "keyboard: Tab reaches submit",
+    "keyboard: checked pregnancy reaches rule engine on Enter submit",
+    "keyboard: typed allergy reaches rule engine",
+    "keyboard: age responds to ArrowUp",
+    "keyboard: age responds to ArrowDown",
+    "keyboard: skin dropdown selection submitted",
+    "768-empty: visible controls have names",
+    "768-empty: sampled text contrast",
+    "768-empty: heading and tabindex structure",
+    "768-empty: no horizontal overflow",
+    "768-result: visible controls have names",
+    "768-result: sampled text contrast",
+    "768-result: heading and tabindex structure",
+    "768-result: no horizontal overflow",
+    "375-empty: visible controls have names",
+    "375-empty: sampled text contrast",
+    "375-empty: heading and tabindex structure",
+    "375-empty: no horizontal overflow",
+    "375-result: visible controls have names",
+    "375-result: sampled text contrast",
+    "375-result: heading and tabindex structure",
+    "375-result: no horizontal overflow",
+    "browser: no uncaught JavaScript errors",
+    "browser: no console errors",
+    "browser: no HTTP 4xx/5xx",
+    "browser: no failed HTTP requests"
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "httpErrors": [],
+  "requestFailures": [],
+  "captures": [
+    {
+      "name": "desktop-empty",
+      "viewport": "1440x900"
+    },
+    {
+      "name": "desktop-result",
+      "viewport": "1440x900"
+    },
+    {
+      "name": "desktop-routine",
+      "viewport": "1440x900"
+    },
+    {
+      "name": "desktop-partial",
+      "viewport": "1440x900"
+    },
+    {
+      "name": "desktop-no-candidates",
+      "viewport": "1440x900"
+    },
+    {
+      "name": "desktop-invalid-image",
+      "viewport": "1440x900"
+    },
+    {
+      "name": "desktop-missing-model",
+      "viewport": "1440x900"
+    },
+    {
+      "name": "390-empty",
+      "viewport": "390x844"
+    },
+    {
+      "name": "390-result",
+      "viewport": "390x844"
+    },
+    {
+      "name": "390-metrics",
+      "viewport": "390x844"
+    },
+    {
+      "name": "390-routine",
+      "viewport": "390x844"
+    },
+    {
+      "name": "390-keyboard-focus",
+      "viewport": "390x844"
+    },
+    {
+      "name": "390-keyboard-result",
+      "viewport": "390x844"
+    },
+    {
+      "name": "768-empty",
+      "viewport": "768x1024"
+    },
+    {
+      "name": "768-result",
+      "viewport": "768x1024"
+    },
+    {
+      "name": "768-metrics",
+      "viewport": "768x1024"
+    },
+    {
+      "name": "768-routine",
+      "viewport": "768x1024"
+    },
+    {
+      "name": "375-empty",
+      "viewport": "375x812"
+    },
+    {
+      "name": "375-result",
+      "viewport": "375x812"
+    },
+    {
+      "name": "375-metrics",
+      "viewport": "375x812"
+    },
+    {
+      "name": "375-routine",
+      "viewport": "375x812"
+    }
+  ],
+  "audits": [
+    {
+      "state": "desktop-empty",
+      "missingNames": [],
+      "lowSampledContrast": [],
+      "h1Count": 1,
+      "positiveTabindex": 0,
+      "mainOverflow": false,
+      "bodyOverflow": false,
+      "viewport": "1440x900"
+    },
+    {
+      "state": "desktop-result",
+      "missingNames": [],
+      "lowSampledContrast": [],
+      "h1Count": 1,
+      "positiveTabindex": 0,
+      "mainOverflow": false,
+      "bodyOverflow": false,
+      "viewport": "1440x900"
+    },
+    {
+      "state": "390-empty",
+      "missingNames": [],
+      "lowSampledContrast": [],
+      "h1Count": 1,
+      "positiveTabindex": 0,
+      "mainOverflow": false,
+      "bodyOverflow": false,
+      "viewport": "390x844"
+    },
+    {
+      "state": "390-result",
+      "missingNames": [],
+      "lowSampledContrast": [],
+      "h1Count": 1,
+      "positiveTabindex": 0,
+      "mainOverflow": false,
+      "bodyOverflow": false,
+      "viewport": "390x844"
+    },
+    {
+      "state": "768-empty",
+      "missingNames": [],
+      "lowSampledContrast": [],
+      "h1Count": 1,
+      "positiveTabindex": 0,
+      "mainOverflow": false,
+      "bodyOverflow": false,
+      "viewport": "768x1024"
+    },
+    {
+      "state": "768-result",
+      "missingNames": [],
+      "lowSampledContrast": [],
+      "h1Count": 1,
+      "positiveTabindex": 0,
+      "mainOverflow": false,
+      "bodyOverflow": false,
+      "viewport": "768x1024"
+    },
+    {
+      "state": "375-empty",
+      "missingNames": [],
+      "lowSampledContrast": [],
+      "h1Count": 1,
+      "positiveTabindex": 0,
+      "mainOverflow": false,
+      "bodyOverflow": false,
+      "viewport": "375x812"
+    },
+    {
+      "state": "375-result",
+      "missingNames": [],
+      "lowSampledContrast": [],
+      "h1Count": 1,
+      "positiveTabindex": 0,
+      "mainOverflow": false,
+      "bodyOverflow": false,
+      "viewport": "375x812"
+    }
+  ],
+  "keyboard": [
+    {
+      "iteration": 1,
+      "before": false,
+      "after": true
+    },
+    {
+      "iteration": 2,
+      "before": true,
+      "after": false
+    },
+    {
+      "iteration": 3,
+      "before": false,
+      "after": true
+    },
+    {
+      "iteration": 4,
+      "before": true,
+      "after": false
+    },
+    {
+      "iteration": 5,
+      "before": false,
+      "after": true
+    }
+  ],
+  "metrics": [
+    {
+      "state": "desktop-empty",
+      "lcpMs": 1468,
+      "cls": 0.0759051097058792,
+      "maxObservedInteractionMs": null
+    },
+    {
+      "state": "390-empty",
+      "lcpMs": 376,
+      "cls": 0.02056674498068903,
+      "maxObservedInteractionMs": null
+    },
+    {
+      "state": "mobile-after-interactions",
+      "lcpMs": 376,
+      "cls": 0.020792416357895638,
+      "maxObservedInteractionMs": 24
+    },
+    {
+      "state": "768-empty",
+      "lcpMs": 508,
+      "cls": 0.2419904221314937,
+      "maxObservedInteractionMs": null
+    },
+    {
+      "state": "375-empty",
+      "lcpMs": 276,
+      "cls": 0.11132506564605628,
+      "maxObservedInteractionMs": null
+    }
+  ],
+  "limitations": [
+    "Synthetic non-face images; no real model weights or inference.",
+    "DOM audit covers names, headings, focus and sampled contrast; axe-core and a screen-reader pass remain pending.",
+    "Viewport emulation in Edge is not a physical-phone test.",
+    "Performance values are local lab observations, not field Core Web Vitals."
+  ],
+  "sourceHashes": {
+    "app/app.py": "9070c319864684c600330d90da187584e10828a033648713833827dec52299b6",
+    "app/pipeline.py": "c78c5994fd38458e0220929bee46ee9e6b83338a3b590d61ae6d3b81b54ca796",
+    "app/pipeline_dummy.py": "c2eab4c535498518e35d330c683595653af99d56d3fb8b54c37307a673cab434",
+    "app/model_config.json": "b53213e55aa59fecdb09c24d79888605306d54d19ffabeeb1abc6d039b80a284",
+    ".streamlit/config.toml": "5cf2a5fa16a1c0a86e053023866dae128189521a999ec33a750b9105332a6fb9",
+    "requirements.txt": "df29bf4ebe99b13fd83de720608ea5c040f21e3ba3176212985732204b6ddaa8",
+    "qa/verify_ui.cjs": "ff9aeaa2207418891efd693db677088cf79d40f6b403516fdda1cdd1f056bdb6",
+    "qa/browser_helpers.cjs": "fba1e6d0e9e37bb2f63c5bc6c988435b9619db1ea3af095c8f32cce7bd801568"
+  },
+  "browserVersion": "156.0.4314.42",
+  "loadingStateObserved": true,
+  "skinSelectionBeforeSubmit": "Dua jam setelah cuci muka, kulit terasa…\nKering atau terasa tertarik",
+  "skinSelectionAfterSubmit": "Kering",
+  "status": "pass",
+  "finishedAt": "2026-10-25T16:00:12.734Z"
+}

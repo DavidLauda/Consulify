@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-25",
+  "scope": "Local simulation demo UI; no real model validation",
+  "pythonTests": {
+    "rulesAndCatalog": 35,
+    "pipelineWithStubs": 13,
+    "status": "pass"
+  },
+  "browserTests": {
+    "main": 80,
+    "loadingAndRadio": 4,
+    "uploadBoundaries": 4,
+    "status": "pass"
+  },
+  "protectedBFiles": {
+    "count": 20,
+    "allUnchanged": true
+  },
+  "sourceHashesMatchFinalFiles": true,
+  "remaining": [
+    "Jalur A weights and metadata; real inference/accuracy tests",
+    "axe-core and screen-reader audit",
+    "physical phone and agreed pixel baseline",
+    "local layout-shift follow-up"
+  ],
+  "entryPoint": "run_demo.ps1",
+  "demoURL": "http://127.0.0.1:8502"
+}

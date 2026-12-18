@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-10-25",
+  "source_url": "https://cekbpom.pom.go.id/all-produk?query=NA18212000454",
+  "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/all",
+  "method": "Pencarian publik read-only; nomor, nama varian, merek, status dan tanggal dicocokkan.",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18212000454",
+    "PRODUCT_NAME": "YOUR SKIN BAE Ultimate Hyaluron HYACROSS 3% + GREEN TEA",
+    "PRODUCT_BRANDS": "AVOSKIN",
+    "PRODUCT_PACKAGE": "Botol, Dus 30 mL, Botol, Dus 20 mL, Botol, Dus 10 mL, Botol,  30 mL, Botol,  20 mL, Botol,  10 mL",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2024-09-12",
+    "PRODUCT_EXPIRED": "2027-09-12",
+    "PRODUCT_UPDATE": "2026-03-14",
+    "REGISTRAR": "AVO INNOVATION TECHNOLOGY, PT",
+    "CATEGORY": "Kosmetika"
+  },
+  "manufacturer_source_url": "https://www.avoskinbeauty.com/product/serum-avoskin-your-skin-bae-hyacross-30-ml-menghidrasi-kulit-kering",
+  "manufacturer_inci": "Water, Hyaluronic Acid, Glycerin, Butylene Glycol, Phenoxyethanol, Xanthan gum, Chlorphenesin, Disodium EDTA, Propylene Glycol, Camellia Sinensis (Leaf) Extract, Sodium Bisulfite, Potassium Sorbate, Sodium Benzoate, Citric Acid",
+  "notes": "INCI dan semua tipe kulit sesuai halaman produsen; cek kemasan terbaru. Nomor tidak tertulis pada teks produsen; dicocokkan melalui nama varian di BPOM. Dapat digunakan untuk semua jenis kulit, terutama kulit kering dan bisa dipakai untuk usia mulai dari 15 tahun."
+}

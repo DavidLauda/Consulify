@@ -1,0 +1,18 @@
+test_boundaries_follow_declared_project_cuts (__main__.PipelineTests.test_boundaries_follow_declared_project_cuts) ... ok
+test_class_mismatch_rejected (__main__.PipelineTests.test_class_mismatch_rejected) ... ok
+test_invalid_cuts_rejected (__main__.PipelineTests.test_invalid_cuts_rejected) ... ok
+test_library_failure_becomes_recoverable_error (__main__.PipelineTests.test_library_failure_becomes_recoverable_error) ... ok
+test_model_missing_does_not_fallback_to_simulation (__main__.PipelineTests.test_model_missing_does_not_fallback_to_simulation) ... ok
+test_no_predicted_masks_is_zero_after_valid_class (__main__.PipelineTests.test_no_predicted_masks_is_zero_after_valid_class) ... ok
+test_optional_failures_preserve_required_result_with_stubs (__main__.PipelineTests.test_optional_failures_preserve_required_result_with_stubs) ... ok
+test_optional_missing_preserves_required_result_with_stubs (__main__.PipelineTests.test_optional_missing_preserves_required_result_with_stubs) ... ok
+test_overlapping_masks_count_union_only (__main__.PipelineTests.test_overlapping_masks_count_union_only) ... ok
+test_quality_is_not_face_detection (__main__.PipelineTests.test_quality_is_not_face_detection) ... ok
+test_required_wrong_task_stops_instead_of_recommending (__main__.PipelineTests.test_required_wrong_task_stops_instead_of_recommending) ... ok
+test_simulated_missing_optional_models_are_unknown (__main__.PipelineTests.test_simulated_missing_optional_models_are_unknown) ... ok
+test_simulation_explicit_and_partial_value_is_none (__main__.PipelineTests.test_simulation_explicit_and_partial_value_is_none) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.022s
+
+OK

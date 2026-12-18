@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-231350/01/detail",
+  "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/12",
+  "method": "Registri kosmetik publik BPOM ditelusuri dengan nomor notifikasi, status Berlaku, dan rentang tanggal kedaluwarsa satu hari. Nama, merek, dan ukuran dicocokkan dengan sumber produk.",
+  "registry_filters": {
+    "product_register": "NA18191234044",
+    "status": "Berlaku",
+    "expire_date_start": "2027-12-18",
+    "expire_date_end": "2027-12-18"
+  },
+  "registration": {
+    "PRODUCT_REGISTER": "NA18191234044",
+    "PRODUCT_NAME": "Lightening Micellar Gentle Wash",
+    "PRODUCT_BRANDS": "WARDAH",
+    "PRODUCT_PACKAGE": "Tube, 50 ml, Tube, 100 ml",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2024-12-18",
+    "PRODUCT_EXPIRED": "2027-12-18",
+    "CATEGORY": "Kosmetika"
+  },
+  "inci_source_name": "Wardah Indonesia",
+  "inci_source_url": "https://www.wardahbeauty.com/en/product/skincare/wardah-lightening-micellar-gentle-wash",
+  "manufacturer_source_url": "https://www.wardahbeauty.com/en/product/skincare/wardah-lightening-micellar-gentle-wash",
+  "manufacturer_inci": "Aqua, Sodium Laureth Sulfate, Sodium Lauroyl Sarcosinate, Glycerin, Hydroxyethylcellulose, PEG-3 Distearate, Propylene Glycol, Cocamidopropyl Betaine, Niacinamide, DMDM Hydantoin, Sodium Chloride, Fragrance, Citric Acid, Glycyrrhiza Glabra (Licorice) Root Extract.",
+  "notes": "Nama varian dan ukuran dicocokkan dengan BPOM. Usia 18 mengikuti lingkup demo. Tag all berarti dipertimbangkan untuk empat tipe kulit."
+}

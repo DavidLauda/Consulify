@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-3583459542/01/detail",
+  "source_csv": "consulify_61_produk_gabungan.csv",
+  "source_record": "lokal-glow-sunserum",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18241702731",
+    "PRODUCT_NAME": "Glow SunSerum SPF 50 PA++++",
+    "PRODUCT_BRANDS": "Juva by ZAP",
+    "PRODUCT_PACKAGE": "Botol, Dus 5 mL, Botol, Dus 10 mL, Botol, Dus 15 mL, Botol, Dus 20 mL, Botol, Dus 30 mL, Botol, Dus 40 mL, Botol, Dus 50 mL, Botol, Dus 60 mL, Botol, Dus 70 mL, Botol, Dus 80 mL, Botol, Dus 100 mL, Botol,  5 mL, Botol,  10 mL, Botol,  15 mL, Botol,  20 mL, Botol,  30 mL, Botol,  40 mL, Botol,  50 mL, Botol,  60 mL, Botol,  70 mL, Botol,  80 mL, Botol,  100 mL, Sachet, Dus 2 mL, Sachet, Dus 5 mL, Sachet, Dus 10 mL, Sachet, Dus 15 mL, Sachet, Dus 20 mL, Sachet, Dus 30 mL, Sachet, Dus 40 mL, Sachet, Dus 50 mL, Sachet, Dus 60 mL, Sachet, Dus 70 mL, Sachet, Dus 80 mL, Sachet, Dus 100 mL, Sachet,  2 mL, Sachet,  5 mL, Sachet,  10 mL, Sachet,  15 mL, Sachet,  20 mL, Sachet,  30 mL, Sachet,  40 mL, Sachet,  50 mL, Sachet,  60 mL, Sachet,  70 mL, Sachet,  80 mL, Sachet,  100 mL, Tube, Dus 5 mL, Tube,  5 mL",
+    "STATUS": "Berlaku",
+    "PRODUCT_EXPIRED": "2027-10-18"
+  },
+  "product_source_url": "https://zapclinic.com/product/glow-sunserum-spf-50-pa",
+  "package_size": "30 mL",
+  "manufacturer_source_url": "https://zapclinic.com/product/glow-sunserum-spf-50-pa",
+  "manufacturer_inci": "Aqua, Triethylhexanoin, Centella Asiatica Extract, Octocrylene, Butyl Methoxydibenzoylmethane, Ethylhexyl Methoxycinnamate, Glyceryl Stearate, PEG-100 Stearate, Dimethicone, Glycerin, Polyacrylamide, C13-C14 Isoparaffin, Phenoxyethanol, Xanthan Gum, Disodium EDTA, Fragrance, Niacinamide, Laureth-7, BHT",
+  "manufacturer_checked_at": "2026-12-18",
+  "manufacturer_min_age_years": null,
+  "source_active_tags": "Niacinamide|Centella Asiatica Extract",
+  "notes": "Metadata diimpor dari consulify_61_produk_gabungan.csv (2026-12-18). Tag all adalah cakupan empat tipe kulit untuk filter demo. Batas usia 18 tahun berasal dari cakupan demo.",
+  "spf_label": "50",
+  "pa_label": "++++"
+}

@@ -1,0 +1,10 @@
+id,name,category,bpom,actives,inci,for_types,bpom_status,bpom_source_url,bpom_checked_at,bpom_evidence,inci_source_url,notes
+test-cleanser,CONTOH Gentle Cleanser,cleanser,TEST0001,,aqua; glycerin; cocamidopropyl betaine,all,test_fixture,,,,,Fiktif untuk unit test
+test-sa,CONTOH Serum Salicylic Acid,treatment,TEST0002,salicylic_acid;niacinamide,aqua; salicylic acid; niacinamide; glycerin,all,test_fixture,,,,,Fiktif untuk unit test
+test-retinol,CONTOH Retinol Serum,treatment,TEST0003,retinol;niacinamide,aqua; retinol; niacinamide; parfum,all,test_fixture,,,,,Fiktif untuk unit test
+test-nia,CONTOH Niacinamide Serum,treatment,TEST0004,niacinamide,aqua; niacinamide; zinc pca,all,test_fixture,,,,,Fiktif untuk unit test
+test-moist,CONTOH Gel Moisturizer,moisturizer,TEST0005,hyaluronic_acid;ceramide,aqua; sodium hyaluronate; ceramide np; glycerin,all,test_fixture,,,,,Fiktif untuk unit test
+test-scent,CONTOH Wangi Cream,moisturizer,TEST0006,ceramide,aqua; ceramide np; parfum; alcohol denat,dry,test_fixture,,,,,Fiktif untuk unit test
+test-sun,CONTOH Sunscreen SPF50,sunscreen,TEST0007,,aqua; zinc oxide; glycerin,all,test_fixture,,,,,Fiktif untuk unit test
+test-unverified,CONTOH Tanpa BPOM,treatment,ISI_DARI_BPOM,niacinamide,aqua; niacinamide,all,pending,,,,,Harus ditolak bahkan pada mode uji
+test-ha,CONTOH Hyaluronic Serum,treatment,TEST0009,hyaluronic_acid,aqua; sodium hyaluronate,all,test_fixture,,,,,Fiktif untuk unit test

@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-3583488765/01/detail",
+  "source_csv": "consulify_61_produk_gabungan.csv",
+  "source_record": "lokal-java-black-tea-soothing-gel-cleanser",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18251200625",
+    "PRODUCT_NAME": "Java Black Tea - Soothing Gel Cleanser",
+    "PRODUCT_BRANDS": "From This Island",
+    "PRODUCT_PACKAGE": "Tube, Dus 100 mL, Tube, Dus 50 mL",
+    "STATUS": "Berlaku",
+    "PRODUCT_EXPIRED": "2028-01-28"
+  },
+  "product_source_url": "https://fromthisisland.com/products/java-black-tea-soothing-gel-cleanser",
+  "package_size": "100 mL",
+  "manufacturer_source_url": "https://fromthisisland.com/products/java-black-tea-soothing-gel-cleanser",
+  "manufacturer_inci": "Water, Glycerin, Coco-Betaine, Camellia Sinensis Leaf Extract, Propanediol, Xanthan Gum, Panthenol, Sodium Chloride, Glyceryl Glucoside, Allantoin, Glyceryl Caprylate, Caprylyl Glycol, Decyl Glucoside, Butylene Glycol, Ethylhexylglycerin, Citric Acid, Piroctone Olamine, Sodium Phytate, Melia Azadirachta Flower Extract, Ocimum Sanctum Leaf Extract, Dextrin, Cananga Odorata Flower Oil, Theobroma Cacao (Cocoa) Extract, Polysorbate 20, Melia Azadirachta Leaf Extract, 1,2-Hexanediol, Curcuma Longa (Turmeric) Root Extract, Glycine Max (Soybean) Seed Extract, Phenoxyethanol, Corallina Officinalis Extract, Centella Asiatica Flower/Leaf/Stem Extract, Hyaluronic Acid, Sodium Hyaluronate, Hydrolyzed Hyaluronic Acid, Tremella Fuciformis (Mushroom) Extract, Ascorbyl Glucoside, Magnesium Chloride, Tocopherol, Calcium Gluconate, Pyridoxine HCl, Yeast Extract, Cyanocobalamin, Saccharomyces/Xylinum/Black Tea Ferment, Caprylic/Capric Triglyceride, Litchi Chinensis Fruit Extract, Calendula Officinalis Flower Extract, Melaleuca Alternifolia (Tea Tree) Leaf Extract, Sodium Benzoate",
+  "manufacturer_checked_at": "2026-12-18",
+  "manufacturer_min_age_years": null,
+  "source_active_tags": "Panthenol|Sodium Hyaluronate|Allantoin",
+  "notes": "Metadata diimpor dari consulify_61_produk_gabungan.csv (2026-12-18). Tag all adalah cakupan empat tipe kulit untuk filter demo. Batas usia 18 tahun berasal dari cakupan demo."
+}

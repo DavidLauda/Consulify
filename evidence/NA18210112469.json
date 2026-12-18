@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-386659/01/detail",
+  "source_csv": "consulify_61_produk_gabungan.csv",
+  "source_record": "lokal-salicylic-acid",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18210112469",
+    "PRODUCT_NAME": "YOUR SKIN BAE SALICYLIC ACID 2% + ZINC",
+    "PRODUCT_BRANDS": "AVOSKIN",
+    "PRODUCT_PACKAGE": "Botol, Dus 30 mL, Botol,  30 mL, Botol, Dus 12 mL",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2024-10-25",
+    "PRODUCT_EXPIRED": "2027-10-25",
+    "PRODUCT_UPDATE": "2026-03-14",
+    "REGISTRAR": "AVO INNOVATION TECHNOLOGY, PT",
+    "CATEGORY": "Kosmetika"
+  },
+  "product_source_url": "https://avoskinbeauty.com/product/serum-avoskin-your-skin-bae-salicylic-acid-30-ml-untuk-kulit-komedo",
+  "package_size": "30 mL",
+  "manufacturer_source_url": "https://avoskinbeauty.com/product/serum-avoskin-your-skin-bae-salicylic-acid-30-ml-untuk-kulit-komedo",
+  "manufacturer_inci": "Water, Glycerin, Butylene Glycol, Salicylic Acid, Hydroxyethyl Cellulose, Biosaccharide Gum-1, Polysorbate-20, Zinc PCA, Sodium Benzoate, Disodium EDTA, Melaleuca Alternifolia (Tea Tree) Leaf Extract, Tocopheryl Acetate, Sodium Bisulfite, Propylene Glycol.",
+  "manufacturer_checked_at": "2026-12-18",
+  "manufacturer_min_age_years": 15,
+  "source_active_tags": "Salicylic Acid|Zinc PCA",
+  "notes": "INCI dan semua tipe kulit sesuai halaman produsen; cek kemasan terbaru. Dapat digunakan untuk semua jenis kulit, terutama kulit berminyak dan bisa dipakai untuk usia mulai dari 15 tahun. Metadata diimpor dari consulify_61_produk_gabungan.csv (2026-12-18).",
+  "previous_snapshot": {
+    "checked_at": "2026-10-25",
+    "source_url": "https://cekbpom.pom.go.id/all-produk?query=NA18210112469",
+    "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/all",
+    "method": "Pencarian publik read-only; nomor, nama varian, merek, status dan tanggal dicocokkan.",
+    "registration": {
+      "PRODUCT_REGISTER": "NA18210112469",
+      "PRODUCT_NAME": "YOUR SKIN BAE SALICYLIC ACID 2% + ZINC",
+      "PRODUCT_BRANDS": "AVOSKIN",
+      "PRODUCT_PACKAGE": "Botol, Dus 30 mL, Botol,  30 mL, Botol, Dus 12 mL",
+      "STATUS": "Berlaku",
+      "PRODUCT_DATE": "2024-10-25",
+      "PRODUCT_EXPIRED": "2027-10-25",
+      "PRODUCT_UPDATE": "2026-03-14",
+      "REGISTRAR": "AVO INNOVATION TECHNOLOGY, PT",
+      "CATEGORY": "Kosmetika"
+    },
+    "manufacturer_source_url": "https://www.avoskinbeauty.com/product/serum-avoskin-your-skin-bae-salicylic-acid-30-ml-untuk-kulit-komedo",
+    "manufacturer_inci": "Water, Glycerin, Butylene Glycol, Salicylic Acid, Hydroxyethyl Cellulose, Biosaccharide Gum-1, Polysorbate-20, Zinc PCA, Sodium Benzoate, Disodium EDTA, Melaleuca Alternifolia (Tea Tree) Leaf Extract, Tocopheryl Acetate, Sodium Bisulfite, Propylene Glycol.",
+    "notes": "INCI dan semua tipe kulit sesuai halaman produsen; cek kemasan terbaru. Dapat digunakan untuk semua jenis kulit, terutama kulit berminyak dan bisa dipakai untuk usia mulai dari 15 tahun."
+  }
+}

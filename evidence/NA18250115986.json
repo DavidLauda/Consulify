@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-3583567252/01/detail",
+  "source_csv": "consulify_61_produk_gabungan.csv",
+  "source_record": "lokal-expertspicules-rejuvenation-shot",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18250115986",
+    "PRODUCT_NAME": "ExpertSpicules Rejuvenation Shot Serum",
+    "PRODUCT_BRANDS": "Juva by ZAP",
+    "PRODUCT_PACKAGE": "Botol, Dus 10 mL, Sachet,  2 mL",
+    "STATUS": "Berlaku",
+    "PRODUCT_EXPIRED": "2028-10-01"
+  },
+  "product_source_url": "https://zapclinic.com/product/expertspicules-rejuvenation-shot-serum-10-ml",
+  "package_size": "10 mL",
+  "manufacturer_source_url": "https://zapclinic.com/product/expertspicules-rejuvenation-shot-serum-10-ml",
+  "manufacturer_inci": "Aqua, Niacinamide, Butylene Glycol, Panthenol, Lactobacillus Ferment, Hydrolyzed Sponge, Allantoin, Soyaethyl Morpholinium Ethosulfate, Glycogen, Dipotassium Glycyrrhizate, Arginine, Biosaccharide Gum-1, Sodium Hyaluronate, Polyacrylate Crosspolymer-6, 1,2-Hexanediol, Caprylyl Glycol, PEG-40 Hydrogenated Castor Oil, Carbomer, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Hydroxyethylcellulose, Calcium Silicate, Sodium Silicate, Disodium EDTA, O-cymen-5-ol, Phenoxyethanol.",
+  "manufacturer_checked_at": "2026-12-18",
+  "manufacturer_min_age_years": null,
+  "source_active_tags": "Niacinamide|Panthenol|Sodium Hyaluronate|Allantoin",
+  "notes": "Metadata diimpor dari consulify_61_produk_gabungan.csv (2026-12-18). NIE dicocokkan melalui nama, merek, dan ukuran di registri; halaman merek tidak menampilkan nomor. Tag all adalah cakupan empat tipe kulit untuk filter demo. Batas usia 18 tahun berasal dari cakupan demo."
+}

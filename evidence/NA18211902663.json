@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-12-17",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-368489/01/detail",
+  "source_archive": "Consulify-Katalog-Streamlit.zip",
+  "source_record": "avo_t3",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18211902663",
+    "PRODUCT_NAME": "YOUR SKIN BAE VITAMIN C 3% + NIACINAMIDE 2% MANDARIN ORANGE FRUIT EXTRACT SERUM",
+    "PRODUCT_BRANDS": "AVOSKIN",
+    "PRODUCT_PACKAGE": "Botol, Dus 30 mL, Botol, Dus 20 mL, Botol, Dus 10 mL, Botol,  30 mL, Botol,  20 mL, Botol,  10 mL, Botol, Dus 12 mL",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2024-09-12",
+    "PRODUCT_EXPIRED": "2027-09-12"
+  },
+  "manufacturer_source_url": "https://www.avoskinbeauty.com/product/serum-avoskin-untuk-mencerahkan-your-skin-bae-vitamin-c-30-ml",
+  "manufacturer_inci": "Aqua, Propylene Glycol, 3-O-Ethyl Ascorbic Acid, Glycerin, Niacinamide, Xanthan Gum, Phenoxyethanol, Chlorphenesin, Citrus Nobilis Fruit Extract, Tetrasodium EDTA, Sodium Bisulfite, Biosaccharide Gum-1, Sodium Hydroxide",
+  "manufacturer_checked_at": "2026-12-17",
+  "product_source_url": "https://www.avoskinbeauty.com/product/serum-avoskin-untuk-mencerahkan-your-skin-bae-vitamin-c-30-ml",
+  "package_size": "30 mL",
+  "manufacturer_min_age_years": "15",
+  "notes": "INCI dan semua tipe kulit sesuai halaman produsen; cek kemasan terbaru. Dapat digunakan untuk semua jenis kulit dan bisa dipakai untuk usia mulai dari 15 tahun. Snapshot 17 Desember 2026 dari Consulify-Katalog-Streamlit.zip.",
+  "previous_snapshot": {
+    "checked_at": "2026-10-25",
+    "source_url": "https://cekbpom.pom.go.id/all-produk?query=NA18211902663",
+    "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/all",
+    "method": "Pencarian publik read-only; nomor, nama varian, merek, status dan tanggal dicocokkan.",
+    "registration": {
+      "PRODUCT_REGISTER": "NA18211902663",
+      "PRODUCT_NAME": "YOUR SKIN BAE VITAMIN C 3% + NIACINAMIDE 2% MANDARIN ORANGE FRUIT EXTRACT SERUM",
+      "PRODUCT_BRANDS": "AVOSKIN",
+      "PRODUCT_PACKAGE": "Botol, Dus 30 mL, Botol, Dus 20 mL, Botol, Dus 10 mL, Botol,  30 mL, Botol,  20 mL, Botol,  10 mL, Botol, Dus 12 mL",
+      "STATUS": "Berlaku",
+      "PRODUCT_DATE": "2024-09-12",
+      "PRODUCT_EXPIRED": "2027-09-12",
+      "PRODUCT_UPDATE": "2026-03-14",
+      "REGISTRAR": "AVO INNOVATION TECHNOLOGY, PT",
+      "CATEGORY": "Kosmetika"
+    },
+    "manufacturer_source_url": "https://www.avoskinbeauty.com/product/serum-avoskin-untuk-mencerahkan-your-skin-bae-vitamin-c-30-ml",
+    "manufacturer_inci": "Aqua, Propylene Glycol, 3-O-Ethyl Ascorbic Acid, Glycerin, Niacinamide, Xanthan Gum, Phenoxyethanol, Chlorphenesin, Citrus Nobilis Fruit Extract, Tetrasodium EDTA, Sodium Bisulfite, Biosaccharide Gum-1, Sodium Hydroxide",
+    "notes": "INCI dan semua tipe kulit sesuai halaman produsen; cek kemasan terbaru. Dapat digunakan untuk semua jenis kulit dan bisa dipakai untuk usia mulai dari 15 tahun."
+  }
+}

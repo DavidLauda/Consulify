@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-3583535225/01/detail",
+  "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/12",
+  "method": "Registri kosmetik publik BPOM ditelusuri dengan nomor notifikasi, status Berlaku, dan rentang tanggal kedaluwarsa satu hari. Nama, merek, dan ukuran dicocokkan dengan sumber produk.",
+  "registry_filters": {
+    "product_register": "NA18251702383",
+    "status": "Berlaku",
+    "expire_date_start": "2028-07-07",
+    "expire_date_end": "2028-07-07"
+  },
+  "registration": {
+    "PRODUCT_REGISTER": "NA18251702383",
+    "PRODUCT_NAME": "Calm Down 100% Mineral Soothing Sunscreen SPF 50+ PA++++",
+    "PRODUCT_BRANDS": "SOMETHINC",
+    "PRODUCT_PACKAGE": "Tube, Dus 25 g, Tube, Dus 50 g",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2025-07-08",
+    "PRODUCT_EXPIRED": "2028-07-07",
+    "CATEGORY": "Kosmetika"
+  },
+  "inci_source_name": "Watsons Indonesia",
+  "inci_source_url": "https://www.watsons.co.id/id/somethinc-calm-down%C2%AE-100-mineral-soothing-sunscreen-spf-50-pa-50-ml/p/BP_66732",
+  "manufacturer_source_url": "https://www.somethinc.com/id/product/detail/calm-down-100-mineral-soothing-sunscreen-spf-50-pa",
+  "manufacturer_inci": "Water, Zinc Oxide, Cyclohexasiloxane, Propanediol, Dicaprylyl Carbonate, Propylheptyl Caprylate, Disiloxane, Silica, Vinyl Dimethicone, Pentylene Glycol, Trimethylsiloxysilicate, Lauryl Polyglyceryl-3 Polydimethylsiloxyethyl Dimethicone, Glyceryl Glucoside, 1,2-Hexanediol, Methyl Methacrylate Crosspolymer, Acrylates Copolymer, Osmanthus Fragrans Flower Extract, Allantoin, Tremella Fuciformis (Mushroom) Extract, Tocopherol, Caesalpinia Spinosa Fruit Extract, Helianthus Annuus Sprout Extract, Panthenol, Calcium Gluconate, Pyridoxine HCl, Yeast Extract, Cyanocobalamin, Polyglyceryl-2 Dipolyhydroxystearate, Magnesium Sulfate, Glycerin, Isododecane, Triethoxycaprylylsilane, Acrylates/Polytrimethylsiloxymethacrylate Copolymer, Polyhydroxystearic Acid, Hydroxyacetophenone, Polyglyceryl-4 Diisostearate/Polyhydroxystearate/Sebacate, Disteardimonium Hectorite, Lecithin, Dimethicone, Ethylhexyl Palmitate, Isostearic Acid, Isopropyl Myristate, Dipotassium Glycyrrhizate, Polyglyceryl-3 Polyricinoleate, Octyldodecanol, Propylene Glycol, Sodium Benzoate, Polyglyceryl-4 Isostearate, Ascorbyl Glucoside, Isopropyl Titanium Triisostearate, Phenoxyethanol, Citric Acid, Ethylhexylglycerin, Magnesium Chloride, CI 77491, CI 77492.",
+  "notes": "Watsons dan merek menyebut 50 mL; nama katalog mengikuti ukuran 50 g di BPOM. Nomor notifikasi sama di kedua sumber. Usia 18 mengikuti lingkup demo. Tag all berarti dipertimbangkan untuk empat tipe kulit."
+}

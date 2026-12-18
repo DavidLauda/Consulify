@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-10-25",
+  "source_url": "https://cekbpom.pom.go.id/all-produk?query=NA18180102799",
+  "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/all",
+  "method": "Pencarian publik read-only; nomor, nama varian, merek, status dan tanggal dicocokkan.",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18180102799",
+    "PRODUCT_NAME": "Unscented Sensitive Facial C-serum",
+    "PRODUCT_BRANDS": "SENSATIA BOTANICALS",
+    "PRODUCT_PACKAGE": "Botol,  1 Liter, Botol,  20 ml, Botol,  60 ml, Botol,  300 mL",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2024-01-03",
+    "PRODUCT_EXPIRED": "2027-01-03",
+    "PRODUCT_UPDATE": "2026-03-13",
+    "REGISTRAR": "SENSATIA BOTANICALS, PT",
+    "CATEGORY": "Kosmetika"
+  },
+  "manufacturer_source_url": "https://www.sensatia.com/id/face/moisturizer/unscented-sensitive-facial-c-serum",
+  "manufacturer_inci": "Aqua, Aloe Barbadensis Leaf Juice, Cetearyl Glucoside & Sorbitan Olivate, Simmondsia Chinensis (Jojoba) Seed Oil, Terminalia Ferdinandiana Fruit Extract, Oenothera Biennis (Evening Primrose) Oil, Rosa Rubiginosa Seed Oil, Butyrospermum Parkii (Shea) Butter, Sodium Citrate, Hippophae Rhamnoides Oil, Argania Spinosa Kernel Oil, Tocopherol (Vitamin E), Benzyl Alcohol & Benzoic Acid & Dehydroacetic Acid, Citric Acid, Xanthan Gum, Schisandra Chinensis Fruit Extract, Centella Asiatica Extract, Carica Papaya (Papaya) Fruit Extract, Camellia Sinensis Leaf Extract, Averrhoa Carambola Fruit Extract.",
+  "notes": "Kategori moisturizer sesuai produsen. Ekstrak buah tidak otomatis diberi tag vitamin_c. for_types=all adalah asumsi proyek, sumber merekomendasikan kulit sensitif."
+}

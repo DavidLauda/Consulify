@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-3583433603/01/detail",
+  "source_csv": "consulify_61_produk_gabungan.csv",
+  "source_record": "lokal-acne-care-gel-wash",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18241206218",
+    "PRODUCT_NAME": "Acne Care Gel Wash",
+    "PRODUCT_BRANDS": "Juva by ZAP",
+    "PRODUCT_PACKAGE": "Botol, Dus 30 mL, Botol, Dus 80 mL, Botol, Dus 100 mL, Botol, Dus 120 mL, Tube, Dus 15 mL, Tube, Dus 30 mL, Sachet,  2 mL, Sachet,  3 mL, Sachet,  5 mL",
+    "STATUS": "Berlaku",
+    "PRODUCT_EXPIRED": "2027-07-30"
+  },
+  "product_source_url": "https://zapclinic.com/product/acne-care-gel-wash-100-ml",
+  "package_size": "100 mL",
+  "manufacturer_source_url": "https://zapclinic.com/product/acne-care-gel-wash-100-ml",
+  "manufacturer_inci": "Aqua, Sodium Laureth Sulfate, Cocamide DEA, PEG-30 Castor Oil, Cocamidopropyl Betaine, Sodium Chloride, Salicylic Acid, Sodium Benzoate, Glycol Distearate, Cocamide MEA, Laureth-10, Benzoic Acid, Sulfur, Phenoxyethanol, Ethylhexylglycerin.",
+  "manufacturer_checked_at": "2026-12-18",
+  "manufacturer_min_age_years": null,
+  "source_active_tags": "Salicylic Acid",
+  "notes": "Metadata diimpor dari consulify_61_produk_gabungan.csv (2026-12-18). Tag all adalah cakupan empat tipe kulit untuk filter demo. Batas usia 18 tahun berasal dari cakupan demo."
+}

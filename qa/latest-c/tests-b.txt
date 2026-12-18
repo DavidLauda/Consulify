@@ -1,0 +1,40 @@
+test_15_real_entries_all_have_matching_evidence (test_catalog.CatalogTests.test_15_real_entries_all_have_matching_evidence) ... ok
+test_allergy_without_alternative_does_not_force_product (test_catalog.CatalogTests.test_allergy_without_alternative_does_not_force_product) ... ok
+test_high_level_removes_treatment (test_catalog.CatalogTests.test_high_level_removes_treatment) ... ok
+test_high_pigmentation_has_sunscreen (test_catalog.CatalogTests.test_high_pigmentation_has_sunscreen) ... ok
+test_niacinamide_allergy_selects_alternative_cleanser (test_catalog.CatalogTests.test_niacinamide_allergy_selects_alternative_cleanser) ... ok
+test_ordinary_case_has_four_real_products (test_catalog.CatalogTests.test_ordinary_case_has_four_real_products) ... ok
+test_pregnant_has_basics_and_no_treatment (test_catalog.CatalogTests.test_pregnant_has_basics_and_no_treatment) ... ok
+test_sensitive_has_no_perfume_or_denat (test_catalog.CatalogTests.test_sensitive_has_no_perfume_or_denat) ... ok
+test_01_pregnant_removes_retinoids_and_treatment (test_rules.RuleTests.test_01_pregnant_removes_retinoids_and_treatment) ... ok
+test_02_sensitive_excludes_perfume_and_denatured_alcohol (test_rules.RuleTests.test_02_sensitive_excludes_perfume_and_denatured_alcohol) ... ok
+test_03_niacinamide_allergy_filters_every_slot_and_needs (test_rules.RuleTests.test_03_niacinamide_allergy_filters_every_slot_and_needs) ... ok
+test_04_high_acne_no_treatment_and_doctor_message (test_rules.RuleTests.test_04_high_acne_no_treatment_and_doctor_message) ... ok
+test_05_pigmentation_requests_sunscreen (test_rules.RuleTests.test_05_pigmentation_requests_sunscreen) ... ok
+test_06_unverified_product_never_selected (test_rules.RuleTests.test_06_unverified_product_never_selected) ... ok
+test_alias_allergy_hyaluronic_and_perfume (test_rules.RuleTests.test_alias_allergy_hyaluronic_and_perfume) ... ok
+test_bha_and_salicylic_are_one_family (test_rules.RuleTests.test_bha_and_salicylic_are_one_family) ... ok
+test_bha_in_inci_not_assumed_to_be_salicylic_acid (test_rules.RuleTests.test_bha_in_inci_not_assumed_to_be_salicylic_acid) ... ok
+test_bpom_requires_evidence_not_only_number (test_rules.RuleTests.test_bpom_requires_evidence_not_only_number) ... ok
+test_breastfeeding_defers_treatment (test_rules.RuleTests.test_breastfeeding_defers_treatment) ... ok
+test_demo_rejects_nonadult_or_invalid_age (test_rules.RuleTests.test_demo_rejects_nonadult_or_invalid_age) ... ok
+test_does_not_modify_inputs_and_is_deterministic (test_rules.RuleTests.test_does_not_modify_inputs_and_is_deterministic) ... ok
+test_duplicate_id_rejected (test_rules.RuleTests.test_duplicate_id_rejected) ... ok
+test_expired_record_rejected_despite_berlaku_label (test_rules.RuleTests.test_expired_record_rejected_despite_berlaku_label) ... ok
+test_failed_photo_quality_stops_recommendation (test_rules.RuleTests.test_failed_photo_quality_stops_recommendation) ... ok
+test_fake_number_rejected_even_with_verified_status (test_rules.RuleTests.test_fake_number_rejected_even_with_verified_status) ... ok
+test_fixtures_rejected_without_explicit_test_mode (test_rules.RuleTests.test_fixtures_rejected_without_explicit_test_mode) ... ok
+test_invalid_cv_rejected (test_rules.RuleTests.test_invalid_cv_rejected) ... ok
+test_missing_cv_is_unknown_and_not_zero (test_rules.RuleTests.test_missing_cv_is_unknown_and_not_zero) ... ok
+test_no_product_reports_empty_slots (test_rules.RuleTests.test_no_product_reports_empty_slots) ... ok
+test_product_age_limit_filters_candidate (test_rules.RuleTests.test_product_age_limit_filters_candidate) ... ok
+test_questionnaire_overrides_model (test_rules.RuleTests.test_questionnaire_overrides_model) ... ok
+test_sensitive_allows_fatty_alcohol (test_rules.RuleTests.test_sensitive_allows_fatty_alcohol) ... ok
+test_simulation_label_is_visible_in_result (test_rules.RuleTests.test_simulation_label_is_visible_in_result) ... ok
+test_skin_type_restriction_is_filter_for_treatment_too (test_rules.RuleTests.test_skin_type_restriction_is_filter_for_treatment_too) ... ok
+test_untagged_retinal_in_inci_is_still_detected (test_rules.RuleTests.test_untagged_retinal_in_inci_is_still_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 1.454s
+
+OK

@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-382934/01/detail",
+  "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/12",
+  "method": "Registri kosmetik publik BPOM ditelusuri dengan nomor notifikasi, status Berlaku, dan rentang tanggal kedaluwarsa satu hari. Nama, merek, dan ukuran dicocokkan dengan sumber produk.",
+  "registry_filters": {
+    "product_register": "NA18211701919",
+    "status": "Berlaku",
+    "expire_date_start": "2027-12-03",
+    "expire_date_end": "2027-12-03"
+  },
+  "registration": {
+    "PRODUCT_REGISTER": "NA18211701919",
+    "PRODUCT_NAME": "HydraMax-C Sunscreen Serum",
+    "PRODUCT_BRANDS": "AZARINE",
+    "PRODUCT_PACKAGE": "Tube, 40 mL (ukuran yang diperiksa)",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2024-12-03",
+    "PRODUCT_EXPIRED": "2027-12-03",
+    "CATEGORY": "Kosmetika"
+  },
+  "inci_source_name": "Watsons Indonesia",
+  "inci_source_url": "https://www.watsons.co.id/id/azarine-azarine-hydramax-c-sunscreen-serum-spf-50-pa-40ml/p/BP_36164",
+  "manufacturer_source_url": "https://www.azarinecosmetic.com/product/azarine-hydramax-c-sunscreen-serum-spf50-pa-40ml-%5Blolos-uji-invivo-invitro%5D-chemical-sunscreen-kulit-kering-sensitif",
+  "manufacturer_inci": "Aqua, Ethylhexyl Methoxycinnamate, Butyl Methoxydibenzoylmethane, Glycerin, Propanediol, Polymethyl Methacrylate, Octocrylene, Butylene Glycol, Ectoin, Ascorbic Acid, Hydroxypropyltrimonium Hyaluronate, Hyaluronic Acid, Acrylates Crosspolymer, Allantoin, Phenoxyethanol, Sodium Acetylated Hyaluronate, Hydrolyzed Hyaluronic Acid, Tocopheryl Acetate, Chlorphenesin, Potassium Hyaluronate, Sodium Hyaluronate Crosspolymer, Hydrolyzed Sodium Hyaluronate, Caprylyl 2-Glyceryl Ascorbate, Xanthan Gum, Sodium Hyaluronate.",
+  "notes": "Nama, SPF, dan ukuran sama pada merek dan Watsons. Merek mencantumkan nomor BPOM dan menyebut kulit kering. Asterisk anotasi retailer dihapus dari nama bahan. Usia 18 mengikuti lingkup demo."
+}

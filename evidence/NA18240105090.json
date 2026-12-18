@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-3583399399/01/detail",
+  "source_csv": "consulify_61_produk_gabungan.csv",
+  "source_record": "lokal-pink-energy-vitamin-serum",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18240105090",
+    "PRODUCT_NAME": "Pink Energy Vitamin Serum",
+    "PRODUCT_BRANDS": "Skin Game",
+    "PRODUCT_PACKAGE": "Botol, Dus 30 mL",
+    "STATUS": "Berlaku",
+    "PRODUCT_EXPIRED": "2027-04-16"
+  },
+  "product_source_url": "https://skingameofficial.com/products/skin-game-pink-energy-vitamin-serum-30ml",
+  "package_size": "30 mL",
+  "manufacturer_source_url": "https://skingameofficial.com/products/skin-game-pink-energy-vitamin-serum-30ml",
+  "manufacturer_inci": "Water/Aqua, Propanediol, Niacinamide, 1,2-Hexanediol, Bakuchiol, Cyanocobalamin, Resveratrol, Sodium Acrylates Copolymer, Butylene Glycol, Lecithin, Trisodium Ethylenediamine Disuccinate, Phenoxyethanol, Ethylhexylglycerin, Citric Acid",
+  "manufacturer_checked_at": "2026-12-18",
+  "manufacturer_min_age_years": null,
+  "source_active_tags": "Niacinamide",
+  "notes": "Metadata diimpor dari consulify_61_produk_gabungan.csv (2026-12-18). Tag all adalah cakupan empat tipe kulit untuk filter demo. Batas usia 18 tahun berasal dari cakupan demo."
+}

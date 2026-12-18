@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-3583463574/01/detail",
+  "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/12",
+  "method": "Registri kosmetik publik BPOM ditelusuri dengan nomor notifikasi, status Berlaku, dan rentang tanggal kedaluwarsa satu hari. Nama, merek, dan ukuran dicocokkan dengan sumber produk.",
+  "registry_filters": {
+    "product_register": "NA11241201475",
+    "status": "Berlaku",
+    "expire_date_start": "2027-10-29",
+    "expire_date_end": "2027-10-29"
+  },
+  "registration": {
+    "PRODUCT_REGISTER": "NA11241201475",
+    "PRODUCT_NAME": "Sensitive Soothe Cleanser",
+    "PRODUCT_BRANDS": "SKINTIFIC",
+    "PRODUCT_PACKAGE": "Tube, Dus 120 mL, Tube, Dus 125 g, Tube, Dus 120 g",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2024-10-29",
+    "PRODUCT_EXPIRED": "2027-10-29",
+    "CATEGORY": "Kosmetika"
+  },
+  "inci_source_name": "Watsons Indonesia",
+  "inci_source_url": "https://www.watsons.co.id/id/skintific-skintific-sensitive-soothe-cleanser-120ml/p/BP_44142",
+  "manufacturer_source_url": "https://id.skintific.com/products/sensitive-soothe-cleanser",
+  "manufacturer_inci": "Aqua, Sodium Cocoyl Glycinate, Sodium Lauroamphoacetate, Acrylates/Steareth-20 Methacrylate Crosspolymer, Potassium Laureth Phosphate, Cocamidopropyl Betaine, Sodium Cocoyl Amino Acids, Sodium Chloride, Phenoxyethanol, Glycerin, Sodium Citrate, Polyquaternium-7, Hydroxyacetophenone, Citric Acid, Glyceryl Glucoside, Bisabolol, Betaine, Ethylhexylglycerin, Dipotassium Glycyrrhizate, Sodium Methyltaurate, Sodium Sarcosinate, Disodium EDTA, Sodium Benzoate, Sodium Lauryl Sulfate.",
+  "notes": "Watsons mencantumkan INCI, ukuran 120 mL, dan nomor BPOM yang sama dengan registri. Usia 18 mengikuti lingkup demo. Tag all berarti dipertimbangkan untuk empat tipe kulit."
+}

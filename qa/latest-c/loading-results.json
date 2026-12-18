@@ -1,0 +1,11 @@
+{
+  "harness": "qa/slow_simulation.py; 2 seconds of synthetic delay; not a performance measurement",
+  "tests": [
+    "Controlled loading: progress text visible while simulation is delayed",
+    "Controlled loading: transitions to completed results",
+    "Keyboard: ArrowRight switches source radio to Model lokal",
+    "Keyboard-selected model source actually reaches missing-weight error"
+  ],
+  "status": "pass",
+  "finishedAt": "2026-10-25T15:52:11.624Z"
+}

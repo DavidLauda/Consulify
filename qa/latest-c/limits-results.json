@@ -1,0 +1,12 @@
+{
+  "tests": [
+    "Exactly 20,000,000 pixels accepted for simulation",
+    "20,005,000 pixels rejected with resize guidance",
+    "Exactly 10,000,000 bytes (10 MB) accepted for simulation",
+    "10,000,001 bytes rejected immediately; Analisis stays disabled"
+  ],
+  "fixture": "Constant-color non-face PNGs and a synthetic PNG padded in memory. No real inference.",
+  "limitBytes": 10000000,
+  "status": "pass",
+  "finishedAt": "2026-10-25T15:59:39.634Z"
+}

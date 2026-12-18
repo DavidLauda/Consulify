@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-10-25",
+  "source_url": "https://cekbpom.pom.go.id/all-produk?query=NA18181203874",
+  "search_endpoint": "https://cekbpom.pom.go.id/produk-dt/all",
+  "method": "Pencarian publik read-only; nomor, nama varian, merek, status dan tanggal dicocokkan.",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18181203874",
+    "PRODUCT_NAME": "Unscented Soapless Facial Cleanser",
+    "PRODUCT_BRANDS": "SENSATIA BOTANICALS",
+    "PRODUCT_PACKAGE": "Botol,  1 Liter, Botol,  20 ml, Botol,  220 ml, Botol,  50 ml, Jerigen,  5 Liter",
+    "STATUS": "Berlaku",
+    "PRODUCT_DATE": "2024-01-03",
+    "PRODUCT_EXPIRED": "2027-01-03",
+    "PRODUCT_UPDATE": "2026-03-13",
+    "REGISTRAR": "SENSATIA BOTANICALS, PT",
+    "CATEGORY": "Kosmetika"
+  },
+  "manufacturer_source_url": "https://www.sensatia.com/id/face/facial-cleanser/unscented-soapless-facial-cleanser",
+  "manufacturer_inci": "Aqua, Decyl Glucoside, Aloe Barbadensis Leaf Juice, Glycerin (Vegetable), Xanthan Gum, Sodium Citrate, Bentonite, Triticum Vulgare (Wheat) Germ Oil, Citric Acid, Benzyl Alcohol & Benzoic Acid & Dehydroacetic Acid, Tocopherol (Vitamin E), Pachyrhizus Erosus Root Extract, Carica Papaya (Papaya) Fruit Extract, Averrhoa Carambola Fruit Extract.",
+  "notes": "Sumber produsen merekomendasikan kulit sensitif; for_types=all adalah tag proyek yang belum diuji untuk empat tipe."
+}

@@ -1,0 +1,30 @@
+{
+  "tests": [
+    "empty: submit disabled without upload",
+    "simulation label visible in results",
+    "pregnant: treatment omitted",
+    "pregnant: warning displayed",
+    "sensitive: filtering warning displayed",
+    "sensitive: harsh SA treatment excluded",
+    "allergy: alternative cleanser shown",
+    "allergy: niacinamide cleanser omitted",
+    "high acne: treatment omitted",
+    "high acne: doctor message displayed",
+    "pigmentation: scenario area displayed",
+    "pigmentation: sunscreen present",
+    "partial: unavailable area not converted to zero",
+    "error: dark image rejected with recovery text",
+    "model mode: absent weights produce error, no silent simulation",
+    "390px: no horizontal overflow in main content",
+    "keyboard: native checkbox can receive focus",
+    "keyboard: Space toggles checkbox",
+    "no uncaught browser JavaScript errors"
+  ],
+  "errors": [],
+  "loadingState": "running",
+  "viewports": [
+    "1440x900",
+    "390x844"
+  ],
+  "fixture": "Synthetic geometric image, not a face. No CV accuracy claim."
+}

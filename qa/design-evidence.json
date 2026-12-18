@@ -1,0 +1,26 @@
+{
+  "contract": "design-contract.md: aplikasi Streamlit lokal, mode simulasi tampak, enam pertanyaan, hasil dan jejak sumber; foto QA geometris tanpa wajah.",
+  "targetViewports": ["1440x900", "390x844"],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "Browser QA memfokuskan checkbox dan Space mengubah statusnya; mobile-keyboard-focus.png memperlihatkan outline. Label tampak dan aria-label tersedia, target label/tombol 44px. Computed style caption #4D6260 dan teks #183330 pada putih diperiksa; alert memakai teks gelap. Reduced motion aktif. Pemeriksaan dasar, bukan audit WCAG lengkap."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "1440x900: metrik tiga kolom dan nama produk panjang muat. 390x844: metrik/checkbox bertumpuk, judul membungkus; main content tidak overflow horizontal menurut pengukuran DOM. Screenshot kedua target ditinjau."
+  },
+  "contentStates": {
+    "loading": {"status":"pass","evidence":"Setelah submit, data-test-script-state=running teramati dan desktop-loading.png diambil sebelum hasil lengkap. Konten diperbarui setelah pemrosesan selesai; backend menyediakan spinner untuk proses lebih lama."},
+    "empty": {"status":"pass","evidence":"Tanpa foto, instruksi unggah tampak dan tombol Analisis nonaktif; desktop-empty.png dan mobile-empty.png."},
+    "error": {"status":"pass","evidence":"Foto hitam ditolak dengan pesan pencahayaan; mode model tanpa acne.pt memberi instruksi salin bobot atau pilih simulasi. Screenshot desktop-error.png dan desktop-missing-model.png."},
+    "partial": {"status":"pass","evidence":"Skenario simulasi Flek belum dianalisis merender Belum tersedia; tidak mengganti data hilang menjadi 0%. Desktop-partial.png. Inferensi model asli tetap belum diuji."},
+    "success": {"status":"pass","evidence":"Unggahan sintetis dan kuesioner menghasilkan hasil berlabel simulasi serta rutinitas produk asli. Kelima skenario guide lolos; browser-results.json menyimpan 19 pemeriksaan."},
+    "permission": {"status":"not-applicable","reason":"Demo localhost tidak meminta izin kamera/OS atau akses akun. Foto dipilih sendiri melalui file uploader; tidak ada state permintaan izin aplikasi."}
+  },
+  "renderedEvidence": [
+    {"viewport":"1440x900","artifact":"desktop-result.png","observation":"Hasil simulasi diberi label, gambar sintetis dikenali sebagai input uji, metrik dan kandidat bahan terbaca."},
+    {"viewport":"1440x900","artifact":"desktop-routine.png","observation":"Nama produk dan sumber BPOM/INCI muat pada lebar desktop."},
+    {"viewport":"390x844","artifact":"mobile-result.png","observation":"Judul panjang membungkus dan metrik tersusun vertikal tanpa overflow."},
+    {"viewport":"390x844","artifact":"mobile-keyboard-focus.png","observation":"Form ponsel dan outline fokus pada checkbox hamil setelah Space diuji."}
+  ]
+}

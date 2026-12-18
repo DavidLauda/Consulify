@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-3583447919/01/detail",
+  "source_csv": "consulify_61_produk_gabungan.csv",
+  "source_record": "lokal-sensio-gentle-care-facial-wash",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18241208069",
+    "PRODUCT_NAME": "Sensio Gentle Care Facial Wash",
+    "PRODUCT_BRANDS": "Juva by ZAP",
+    "PRODUCT_PACKAGE": "Sachet (Tester),  2 mL, Sachet,  2 mL, Botol, Dus 30 mL, Botol, Dus 90 mL, Botol, Dus 95 mL, Botol, Dus 100 mL, Botol,  80 mL, Botol, Dus 80 mL",
+    "STATUS": "Berlaku",
+    "PRODUCT_EXPIRED": "2027-09-18"
+  },
+  "product_source_url": "https://zapclinic.com/product/sensio-gentle-care-facial-wash-80-ml",
+  "package_size": "80 mL",
+  "manufacturer_source_url": "https://zapclinic.com/product/sensio-gentle-care-facial-wash-80-ml",
+  "manufacturer_inci": "Aqua, Glycerin, Stearyl Alcohol, Panthenol, Cocamidopropyl Betaine, Sodium Cocoyl Isethionate, Sodium Benzoate, Xanthan Gum, Disodium Cocoyl Glutamate, Sodium PCA, Urea, Citric Acid, Allantoin, Tetrasodium Glutamate Diacetate, Ceramide NP, Fragrance, Trehalose, Leuconostoc/Radish Root Ferment Filtrate, Polyquaternium-51, Sodium Chloride, Sodium Hyaluronate, Sodium Glycolate, PEG-7 Glyceryl Cocoate, Phenoxyethanol, Pentylene Glycol, Sodium Acetylated Hyaluronate, Sodium Hyaluronate Crosspolymer, Hydrolyzed Sodium Hyaluronate, Ethylhexylglycerin.",
+  "manufacturer_checked_at": "2026-12-18",
+  "manufacturer_min_age_years": null,
+  "source_active_tags": "Ceramide NP|Panthenol|Sodium Hyaluronate|Allantoin",
+  "notes": "Metadata diimpor dari consulify_61_produk_gabungan.csv (2026-12-18). Tag all adalah cakupan empat tipe kulit untuk filter demo. Batas usia 18 tahun berasal dari cakupan demo."
+}

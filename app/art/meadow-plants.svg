@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <g id="grass" stroke="#599745" fill="none" stroke-linecap="round" stroke-width="4">
+      <path d="M0 0l-5-9M5-1l2-13M11 0l6-7"/>
+    </g>
+    <g id="bloom" stroke="#362926" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 0Q11 55 3 95" fill="none"/>
+      <path d="M6 73Q-25 75-29 44Q-4 44 6 73ZM7 83Q37 83 40 56Q16 56 7 83Z" fill="#7dca57"/>
+      <path d="M-12-22C-33-55 18-71 17-30C48-59 67-10 29-8C69 0 36 46 17 20C32 60-23 62-14 24C-40 53-64 8-30 3C-70-4-44-47-12-22Z" fill="currentColor"/>
+      <circle r="17" cy="-2" fill="#ffda54"/>
+      <path d="M-6-5v3M6-5v3M-4 4q4 5 8 0" fill="none" stroke-width="2.8"/>
+    </g>
+    <g id="bud">
+      <path d="M0 0v21" stroke="#659c42" stroke-width="3" stroke-linecap="round"/>
+      <path d="M0-5C-7-16-15-3-7 1C-18 8-4 15 0 7C6 17 16 7 8 1C18-6 4-16 0-5Z" fill="currentColor"/>
+      <circle r="3.8" fill="#ffd358"/>
+    </g>
+  </defs>
+  <symbol id="left" viewBox="44 150 300 186">
+    <use href="#grass" transform="translate(60 183)"/>
+    <use href="#grass" transform="translate(213 201) scale(.7)"/>
+    <use href="#grass" transform="translate(151 312)"/>
+    <use href="#bud" color="#fffef4" transform="translate(272 166) rotate(15) scale(.75)"/>
+    <use href="#bud" color="#ffea6f" transform="translate(96 271) rotate(-19)"/>
+    <use href="#bloom" color="#fffdf0" transform="translate(146 216) rotate(-10) scale(1.06)"/>
+    <use href="#bloom" color="#ff9ab8" transform="translate(252 257) rotate(13) scale(.68)"/>
+  </symbol>
+  <symbol id="center" viewBox="403 212 630 124">
+    <use href="#grass" transform="translate(476 242) scale(.67)"/>
+    <use href="#grass" transform="translate(828 279) scale(.87)"/>
+    <use href="#bud" color="#fffef4" transform="translate(433 240) rotate(17) scale(.55)"/>
+    <use href="#bud" color="#fffef4" transform="translate(713 303) rotate(-6) scale(.65)"/>
+    <use href="#bud" color="#ffea6f" transform="translate(556 293) rotate(-20) scale(.9)"/>
+    <use href="#bud" color="#ffea6f" transform="translate(947 304) rotate(27) scale(.84)"/>
+  </symbol>
+  <symbol id="right" viewBox="1100 150 300 186">
+    <use href="#grass" transform="translate(1160 226) scale(.75)"/>
+    <use href="#grass" transform="translate(1329 288)"/>
+    <use href="#grass" transform="translate(1375 204)"/>
+    <use href="#bud" color="#fffef4" transform="translate(1124 195) rotate(-15) scale(.88)"/>
+    <use href="#bud" color="#fffef4" transform="translate(1351 157) rotate(-20) scale(.74)"/>
+    <use href="#bud" color="#ffea6f" transform="translate(1370 282) rotate(16) scale(.94)"/>
+    <use href="#bloom" color="#ff9ab8" transform="translate(1282 211) rotate(12) scale(1.1)"/>
+    <use href="#bloom" color="#fffdf0" transform="translate(1178 271) rotate(-12) scale(.57)"/>
+  </symbol>
+</svg>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consulify</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<g id="flower" stroke="#342826" stroke-width="2.5" stroke-linejoin="round">
+<path fill="currentColor" d="M24 11C13 -6 36 -12 38 7C56 -4 63 18 47 23C67 30 50 47 39 37C39 58 16 53 22 37C6 51 -6 30 11 24C-6 15 9 -2 24 11Z"/>
+<circle cx="29" cy="23" r="12" fill="#ffdc57"/>
+<path d="M25 20v2m8-2v2m-7 4q3 4 6 0" fill="none" stroke-linecap="round" stroke-width="2"/>
+</g>
+<symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+<symbol id="camera-icon" viewBox="0 0 24 24"><path d="M5 6h3l1.5-2h5L16 6h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 018 0v3m-4 5v2"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="routine-cleanser" viewBox="0 0 24 24"><path d="M7 12c0-2.5 3.5-7 5-9 1.5 2 5 6.5 5 9a5 5 0 0 1-10 0Z"/><path d="M4 15v4m-2-2h4m14-9v4m-2-2h4"/></symbol>
+<symbol id="routine-treatment" viewBox="0 0 24 24"><path d="m12 7 5 5m-7-3-5 5-1 4 2 2 4-1 5-5M13 6l3-3a1.5 1.5 0 0 1 2 0l3 3a1.5 1.5 0 0 1 0 2l-3 3"/><path d="m5 19-2 2"/></symbol>
+<symbol id="routine-moisturizer" viewBox="0 0 24 24"><path d="M5 9h14a2 2 0 0 1 2 2v6a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-6a2 2 0 0 1 2-2Zm0 0V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2m-9 5h4"/></symbol>
+<symbol id="routine-sunscreen" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+</defs></svg>
+<div class="sky" aria-hidden="true">
+  <img class="cloud c1" src="cloud.svg" alt=""><img class="cloud c2" src="cloud.svg" alt="">
+  <img class="cloud c3" src="cloud.svg" alt=""><img class="cloud c4" src="cloud.svg" alt="">
+  <img class="sun" src="sun.svg" alt=""><img class="butterfly" src="butterfly.svg" alt="">
+  <div class="meadow">
+    <svg class="meadow-plants meadow-left"><use href="meadow-plants.svg#left"/></svg>
+    <svg class="meadow-plants meadow-center"><use href="meadow-plants.svg#center"/></svg>
+    <svg class="meadow-plants meadow-right"><use href="meadow-plants.svg#right"/></svg>
+  </div>
+</div>
+<div id="page" role="region" aria-label="Consulify" tabindex="0">
+<header>
+  <div class="brand"><svg viewBox="-2 -6 63 60" aria-hidden="true"><use href="#flower"/></svg>Consulify</div>
+  <div class="actions">
+    <button id="settings" aria-haspopup="dialog"><span class="dot"></span><span id="source">Simulasi</span><svg class="icon"><use href="#chevron"/></svg></button>
+    <button id="help" aria-haspopup="dialog" aria-label="Panduan dan informasi">?</button>
+  </div>
+</header>
+<main>
+  <h1 tabindex="-1"><span id="title">Kenali <em>kulitmu!</em></span></h1>
+  <ol class="steps" aria-label="Tahap analisis">
+    <li aria-current="step"><span>1</span>Foto</li><li><span>2</span>Kuesioner</li><li><span>3</span>Hasil</li>
+  </ol>
+  <section id="start" class="panel">
+    <div id="drop">
+      <div id="empty">
+        <img class="camera" src="camera.svg" alt="" draggable="false">
+        <h2>Foto wajah</h2>
+        <p>Pakai kamera atau seret fotomu ke sini.</p>
+      </div>
+      <div id="selected" hidden>
+        <img id="preview" alt="Pratinjau foto wajah">
+        <button id="remove" aria-label="Hapus foto"><svg class="icon"><use href="#close"/></svg></button>
+        <h2>Foto siap!</h2>
+      </div>
+      <input type="file" id="file" hidden accept="image/jpeg,image/png,.jpg,.jpeg,.png">
+      <div class="buttons">
+        <button id="openCamera" class="primary" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#camera-icon"/></svg><span>Ambil foto</span></button>
+        <button id="choose"><svg class="icon" aria-hidden="true"><use href="#upload"/></svg><span>Pilih foto</span></button>
+        <button id="next" class="primary" hidden>Lanjut <svg class="icon"><use href="#arrow"/></svg></button>
+      </div>
+      <p class="fine" id="limit">JPG atau PNG · Maks. 10 MB</p>
+      <p role="alert" class="error" id="photoError" hidden></p>
+    </div>
+    <button id="tips" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24"><path d="M9 18c0-4-4-4-4-9a7 7 0 1114 0c0 5-4 5-4 9zM10 21h4M12 18v-6m-2-2 2 2 2-2"/></svg>Tips foto yang baik<svg class="icon onward"><use href="#chevron"/></svg></button>
+  </section>
+  <p class="privacy"><svg class="icon"><use href="#lock"/></svg>Fotomu hanya diproses di perangkat ini.</p>
+  <form id="questions" class="panel" hidden>
+    <p class="notice modeNote"></p>
+    <label for="skin">Dua jam setelah cuci muka, kulitmu terasa bagaimana?</label>
+    <select id="skin" required>
+      <option value="" selected disabled>Pilih kondisi kulitmu</option>
+      <option value="oily">Berminyak di seluruh wajah</option>
+      <option value="dry">Kering atau terasa tertarik</option>
+      <option value="combination">Berminyak di T-zone saja</option>
+      <option value="normal">Nyaman, tidak kering atau berminyak</option>
+    </select>
+    <label for="age">Usia (tahun)</label><input id="age" type="number" min="18" max="100" required inputmode="numeric" placeholder="18–100">
+    <fieldset><legend>Centang yang sesuai denganmu</legend>
+      <label><input id="pregnant" type="checkbox">Sedang hamil</label>
+      <label><input id="nursing" type="checkbox">Sedang menyusui</label>
+      <label><input id="sensitive" type="checkbox">Kulit mudah iritasi atau perih</label>
+    </fieldset>
+    <label for="allergy">Alergi bahan <small>(opsional)</small></label>
+    <input id="allergy" placeholder="Contoh: niacinamide, parfum" maxlength="500">
+    <div class="buttons"><button type="button" id="back">Kembali</button>
+    <button class="primary" type="submit">Analisis <svg class="icon"><use href="#arrow"/></svg></button></div>
+    <p role="alert" class="error" id="analysisError" hidden></p>
+  </form>
+  <section class="panel" id="busy" hidden role="status"><img src="camera.svg" alt=""><h2>Memproses foto…</h2><p>Sebentar, kami sedang menyaring produk untukmu.</p></section>
+  <section id="results" hidden>
+    <div id="summary"></div>
+    <div class="buttons"><button id="edit">Ubah jawaban</button><button class="primary" id="reset">Mulai lagi</button></div>
+  </section>
+</main>
+</div>
+<dialog id="dialog" aria-labelledby="dialogTitle">
+  <div class="dialogTop"><h2 id="dialogTitle"></h2><button id="dismiss" aria-label="Tutup"><svg class="icon"><use href="#close"/></svg></button></div>
+  <div id="options" hidden>
+    <fieldset><legend>Sumber analisis</legend>
+      <label><input type="radio" name="mode" value="simulation" checked>Simulasi</label>
+      <label><input type="radio" name="mode" value="model">Model lokal</label>
+    </fieldset>
+    <div id="scenarioBlock"><label for="scenario">Skenario uji</label><select id="scenario"></select></div>
+    <p id="modeInfo"></p>
+    <button class="primary" id="save">Terapkan</button>
+  </div>
+  <div id="guide" hidden>
+    <p>Pilih foto wajah, isi enam pertanyaan singkat, lalu lihat ringkasan dan pilihan produk perawatan.</p>
+    <p class="notice modeNote"></p>
+    <details><summary>Katalog dan batasan demo</summary>
+      <p id="catalog"></p><p>Cek komposisi terbaru pada kemasan. Registrasi BPOM tidak menjamin kecocokan produk.</p>
+      <p>Tipe kulit mengikuti kuesioner. Aplikasi belum memeriksa keberadaan wajah, kemerahan, atau kulit kombinasi dari foto. Ambang jerawat dan flek mengikuti aturan proyek.</p>
+      <p>Demo akademik lokal untuk usia 18–100 tahun. Hasil bersifat informatif dan belum divalidasi untuk diagnosis medis. Penggunaan ACNE04 mengikuti lisensi dataset.</p>
+    </details>
+    <details><summary>Privasi foto</summary><p>Foto diproses di memori sesi lokal. Aplikasi tidak menyimpan foto ke disk. Pilih “Mulai lagi” untuk membersihkan sesi analisis.</p></details>
+  </div>
+  <div id="photoGuide" hidden>
+    <p>Gunakan cahaya merata dan hadapkan wajah ke kamera. Dekatkan kamera sampai wajah terlihat jelas.</p>
+    <p>Pilih foto yang tajam, tanpa filter, dengan wajah bebas dari rambut atau aksesori yang menutupi kulit.</p>
+    <p class="notice">Gunakan JPG atau PNG hingga 10 MB, maksimal 20 megapiksel. Sisi terpendek minimal 200 piksel.</p>
+  </div>
+  <div id="cameraPanel" hidden>
+    <p id="cameraStatus" role="status"></p>
+    <p id="cameraError" role="alert" class="error" hidden></p>
+    <video id="cameraPreview" autoplay muted playsinline aria-label="Pratinjau kamera" hidden></video>
+    <div class="buttons">
+      <button id="shutter" class="primary" disabled><svg class="icon" aria-hidden="true"><use href="#camera-icon"/></svg>Jepret</button>
+      <button id="cameraChoose" hidden>Pilih foto</button>
+    </div>
+  </div>
+  <div id="productDetails" hidden></div>
+</dialog>
+</body></html>

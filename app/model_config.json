@@ -1,0 +1,9 @@
+{
+  "acne_conf": 0.10,
+  "acne_cuts": [5, 20, 50],
+  "pig_conf": 0.05,
+  "pig_classes": ["Pigmentation"],
+  "min_side": 200,
+  "dark": 50,
+  "bright": 220
+}

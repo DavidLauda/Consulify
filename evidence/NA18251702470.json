@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-18",
+  "source_url": "https://cekbpom.pom.go.id/produk/MAZA-3583541286/01/detail",
+  "source_csv": "consulify_61_produk_gabungan.csv",
+  "source_record": "lokal-acne-protectea-physical-sunscreen",
+  "registration": {
+    "PRODUCT_REGISTER": "NA18251702470",
+    "PRODUCT_NAME": "Acne Protectea Physical UV Shield SPF 30 PA++++",
+    "PRODUCT_BRANDS": "Finally Found You!",
+    "PRODUCT_PACKAGE": "Tube, Dus 50 g",
+    "STATUS": "Berlaku",
+    "PRODUCT_EXPIRED": "2028-07-10"
+  },
+  "product_source_url": "https://finallyfoundyou.id/products/892500/finally-found-you%21-acne-protectea-physical-sunscreen-spf-30-pa%2B%2B%2B%2B-50g%7C-sunscreen-wajah-untuk-kulit-berjerawat-%26-sensitif",
+  "package_size": "50 g",
+  "manufacturer_source_url": "https://finallyfoundyou.id/products/892500/finally-found-you%21-acne-protectea-physical-sunscreen-spf-30-pa%2B%2B%2B%2B-50g%7C-sunscreen-wajah-untuk-kulit-berjerawat-%26-sensitif",
+  "manufacturer_inci": "Water, Zinc Oxide, Coco-Caprylate/Caprate, Ethylhexyl Palmitate, Camellia Sinensis Leaf Extract, Phenyl Trimethicone, Butylene Glycol, Dibutyl Adipate, Silica, Pentylene Glycol, Polymethyl Methacrylate, Polyhydroxystearic Acid, Panthenol, Beheneth-25, Cetearyl Olivate, Triethoxycaprylylsilane, Sorbitan Olivate, Glyceryl Stearate, Allantoin, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Ammonium Acryloyldimethyltaurate/VP Copolymer, Caprylyl Glycol, Polyacrylate Crosspolymer-6, Glycerin, 1,2-Hexanediol, Propanediol, Sodium Phytate, Phenoxyethanol, Biosaccharide Gum-1, Ethyl Hexanediol, Solanum Lycopersicum (Tomato) Fruit Extract, Tremella Fuciformis (Mushroom) Extract, Ethylhexylglycerin, Ascorbyl Glucoside, Magnesium Chloride, Calcium Gluconate, Pyridoxine HCl, Yeast Extract, Cyanocobalamin.",
+  "manufacturer_checked_at": "2026-12-18",
+  "manufacturer_min_age_years": null,
+  "source_active_tags": "Panthenol|Allantoin|Zinc Oxide",
+  "notes": "Metadata diimpor dari consulify_61_produk_gabungan.csv (2026-12-18). Merek menyatakan usia minimum dalam bulan. Kolom usia dalam tahun dikosongkan, bukan berarti tanpa batas usia. Tag all adalah cakupan empat tipe kulit untuk filter demo. Batas usia 18 tahun berasal dari cakupan demo.",
+  "spf_label": "30",
+  "pa_label": "++++"
+}
