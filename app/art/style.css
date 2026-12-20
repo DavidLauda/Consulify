@@ -178,12 +178,26 @@ details p{font-size:15px;color:var(--sub)}
 #summary .result-overview .modeNote{margin:0 0 10px;padding:8px 12px;font-size:14px}
 #summary .result-overview .fine{margin:8px 0 0}
 .result-disclosure{margin-top:8px}
-.result-disclosure summary{
+.result-disclosure > summary,.exclusion-group > summary{
   min-height:44px;padding:10px 2px;
   color:var(--ink);font-size:15px;line-height:1.5;
 }
-.result-disclosure summary::marker{color:#814069}
-.result-disclosure[open] summary{margin-bottom:4px}
+.result-disclosure > summary::marker,.exclusion-group > summary::marker{color:#814069}
+.result-disclosure[open] > summary{margin-bottom:4px}
+#summary .exclusion-note{margin:0 0 10px;font-size:14px}
+.exclusion-groups{display:grid;gap:8px;margin:0 0 12px}
+.exclusion-group{border:1px solid #d8cbc0;border-radius:14px;background:#fff8ed}
+.exclusion-group > summary{padding:10px 12px;border-radius:13px}
+.exclusion-count{
+  display:inline-block;margin-inline-start:6px;padding:1px 8px;border-radius:999px;
+  background:#ffebf2;color:var(--ink);font-size:13px;white-space:nowrap;
+}
+.exclusion-rules{padding:0 12px 12px}
+.exclusion-rule{padding-top:10px;border-top:1px solid #d8cbc0}
+.exclusion-rule+.exclusion-rule{margin-top:10px}
+#summary .exclusion-rule > p{margin:0 0 6px;font-size:14px;font-weight:800}
+.exclusion-products{margin:0;padding-inline-start:20px;font-size:14px}
+.exclusion-products li+li{margin-top:4px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0}
 .stats div{background:#e2f4ff;padding:10px 12px;border-radius:14px;font-size:14px}
 .stats div:nth-child(2){background:#ffe2e9}.stats div:nth-child(3){background:#e4f5ca}

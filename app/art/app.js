@@ -482,6 +482,61 @@ function renderPhotoDetails(root, cv) {
   cv.notes.forEach(note => append(analysis, "p", note));
 }
 
+const exclusionLabels = new Map([
+  ["BPOM/INCI belum memiliki bukti pemeriksaan yang lengkap", "Bukti belum lengkap"],
+  ["Daftar INCI kosong", "Bukti belum lengkap"],
+  ["Kategori tidak sesuai slot", "Kategori tidak sesuai"],
+  ["Belum memenuhi batas usia pada metadata produk", "Batas usia"],
+  ["Tidak ditag untuk tipe kulit ini", "Tipe kulit tidak cocok"],
+  ["Lebih dari satu kelompok aktif iritatif; dibatasi oleh kebijakan MVP", "Batas bahan aktif"],
+  ["Aktif iritatif dibatasi ke slot treatment pada MVP", "Batas bahan aktif"],
+  ["Mengandung retinoid/hydroquinone", "Hamil atau menyusui"],
+  ["Treatment ditunda selama hamil/menyusui pada MVP", "Hamil atau menyusui"],
+  ["Mengandung pewangi/alcohol denat", "Kulit sensitif"],
+  ["Treatment iritatif ditunda untuk kulit sensitif pada MVP", "Kulit sensitif"],
+  ["Tidak cocok dengan kandidat kebutuhan bahan aktif", "Bahan aktif tidak cocok"]
+]);
+
+function renderExclusions(root, exclusionsBySlot, names) {
+  const details = append(root, "details", "", "result-disclosure");
+  append(details, "summary", "Produk yang disisihkan");
+
+  const groups = new Map();
+  for (const exclusions of Object.values(exclusionsBySlot)) {
+    for (const [id, reasons] of Object.entries(exclusions)) {
+      for (const reason of reasons) {
+        const label = reason.startsWith("Cocok dengan alergi yang diisi: ")
+          ? "Alergi bahan" : exclusionLabels.get(reason) ?? "Alasan lainnya";
+        if (!groups.has(label)) groups.set(label, {products: new Set(), rules: new Map()});
+        const {products, rules} = groups.get(label);
+        products.add(id);
+        if (!rules.has(reason)) rules.set(reason, new Set());
+        rules.get(reason).add(id);
+      }
+    }
+  }
+
+  if (!groups.size) {
+    append(details, "p", "Tidak ada produk yang disisihkan.");
+    return;
+  }
+
+  append(details, "p", "Satu produk bisa masuk beberapa kelompok.", "exclusion-note");
+  const groupList = append(details, "div", "", "exclusion-groups");
+  for (const [label, {products, rules}] of groups) {
+    const group = append(groupList, "details", "", "exclusion-group");
+    const summary = append(group, "summary", label + " ");
+    append(summary, "span", products.size + " produk", "exclusion-count");
+    const content = append(group, "div", "", "exclusion-rules");
+    for (const [reason, ids] of rules) {
+      const rule = append(content, "div", "", "exclusion-rule");
+      append(rule, "p", reason);
+      const list = append(rule, "ul", "", "exclusion-products");
+      for (const id of ids) append(list, "li", names[id] ?? id);
+    }
+  }
+}
+
 function renderResultNotes(root, result, names, cv) {
   const extra = append(root, "div", "", "result-notes");
   const warnings = append(extra, "div", "", "result-warnings");
@@ -501,14 +556,7 @@ function renderResultNotes(root, result, names, cv) {
     append(important ? warnings : notes, "p", note, "fine");
   }
 
-  const details = append(extra, "details", "", "result-disclosure");
-  append(details, "summary", "Produk yang disisihkan");
-  for (const exclusions of Object.values(result.exclusions)) {
-    for (const [id, reasons] of Object.entries(exclusions)) {
-      append(details, "p", names[id] + " — " + reasons.join(". "));
-    }
-  }
-  if (details.childElementCount === 1) append(details, "p", "Tidak ada produk yang disisihkan.");
+  renderExclusions(extra, result.exclusions, names);
 }
 
 function showResults({cv, result, names}) {
