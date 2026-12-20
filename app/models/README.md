@@ -1,6 +1,8 @@
 # Bobot dari Jalur A
 
-Tiga checkpoint Jalur A dipasang secara lokal. Bobot dikecualikan dari Git.
+Tiga checkpoint Jalur A berikut ikut saat repositori di-clone dan ditujukan
+untuk demo akademik Consulify. Pasang dependensi `requirements-models.txt`,
+lalu pilih **Model lokal** di aplikasi.
 
 | Sumber | File aplikasi | Model dan keluaran | Ultralytics saat training | Metrik validasi dalam checkpoint |
 | --- | --- | --- | --- | --- |

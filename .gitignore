@@ -2,6 +2,9 @@
 __pycache__/
 *.py[cod]
 app/models/*.pt
+!app/models/acne.pt
+!app/models/pigmentation.pt
+!app/models/skin_type.pt
 data/
 photos/
 *.jpg

@@ -2,8 +2,8 @@
 
 Paket demo lokal untuk tugas mata kuliah AI. **Jalur B sudah dapat dijalankan
 tanpa GPU, model, atau pustaka eksternal.** Jalur C menyediakan Streamlit dengan
-simulasi yang ditandai, serta sambungan model lokal. Bobot Jalur A bisa
-dipasang secara terpisah.
+simulasi yang ditandai dan analisis foto dengan tiga model Jalur A.
+Ketiga bobot model ikut saat repositori di-clone.
 
 Pengguna bisa mengambil foto lewat kamera atau memilih file, lalu melihat
 rekomendasi dan alternatif yang lolos filter. Lihat
@@ -26,13 +26,19 @@ secara sengaja: `python app/demo_rules.py --fixtures`.
 
 ## Menjalankan tampilan
 
-Pakai Python Windows 3.12, bukan Python MSYS untuk instalasi Streamlit:
+Untuk mencoba analisis foto asli pada Windows, pakai Python 3.12 dan
+jalankan perintah berikut dari PowerShell:
 
 ```powershell
+git clone https://github.com/DavidLauda/Consulify.git
+cd Consulify
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements-models.txt
 .\.venv\Scripts\python.exe -m streamlit run app/app.py --server.port 8502
 ```
+
+Di halaman aplikasi, buka menu mode dan pilih **Model lokal**, lalu klik
+**Terapkan**. Untuk mode **Simulasi** saja, cukup pasang `requirements.txt`.
 
 Konfigurasi mengikat server ke `127.0.0.1`, menonaktifkan statistik penggunaan,
 dan membatasi foto 10 MB (10.000.000 byte). Buka `http://127.0.0.1:8502` pada laptop yang sama.
@@ -70,19 +76,15 @@ diganti di kode untuk memicu jerawat tinggi atau flek.
 
 ## Integrasi dengan Jalur A
 
-1. Di `app/models/`, pasang `best.pt` sebagai `acne.pt`, `best-2.pt` sebagai
-   `pigmentation.pt`, dan `best-3.pt` sebagai `skin_type.pt`.
-2. Pasang `requirements-models.txt` pada environment yang sama.
-3. Konfigurasi flek memakai kelas `Pigmentation`. Cocokkan `acne_cuts` dengan
-   `severity.csv` saat tersedia dan evaluasi confidence pada data uji.
-4. Jalankan ulang server dan pilih **Model lokal**. Screenshot kotak prediksi
-   jerawat baru tersedia pada mode ini. Inferensi memakai CPU untuk portabilitas.
-5. Jika model skin type/flek belum tersedia, UI menuliskan belum tersedia.
-   Jika model jerawat belum ada, UI memberi pesan pemulihan.
+Mode **Model lokal** memuat `acne.pt`, `pigmentation.pt`, dan `skin_type.pt`
+dari `app/models/` dan menjalankan inferensi di CPU. Bagian detail analisis
+menampilkan kotak jerawat, mask kelas `Pigmentation` saat terdeteksi, serta
+prediksi tipe kulit dari foto. Jika model tipe kulit atau flek gagal dimuat,
+hasil terkait ditandai belum tersedia.
 
 Metadata ketiga checkpoint tercatat di [folder model](app/models/README.md).
 Ambang jumlah lesi mengikuti konfigurasi proyek hingga hasil kalibrasi Jalur A
-tersedia.
+tersedia. Bobot yang dibundel ditujukan untuk demo akademik Consulify.
 
 ## Uji dan presentasi
 
