@@ -1,33 +1,17 @@
-# Consulify
+# 🌼 Consulify
 
-Paket demo lokal untuk tugas mata kuliah AI. **Jalur B sudah dapat dijalankan
-tanpa GPU, model, atau pustaka eksternal.** Jalur C menyediakan Streamlit dengan
-simulasi yang ditandai dan analisis foto dengan tiga model Jalur A.
-Ketiga bobot model ikut saat repositori di-clone.
+**A local AI demo that turns a face photo and a short questionnaire into an explainable skincare routine.**
 
-Pengguna bisa mengambil foto lewat kamera atau memilih file, lalu melihat
-rekomendasi dan alternatif yang lolos filter. Lihat
-[sumber katalog](RULES_AND_SOURCES.md) dan [catatan QA Jalur C](qa/REPORT_JALUR_C.md).
+Take a photo or upload one, explore what three YOLO11 models predict, and see why the app recommends or filters out a product. Consulify runs on your computer. The three trained model files are included, and inference runs on CPU.
 
-## Mulai dari sini
+[Run the demo](#quick-start) · [How it works](#how-it-works) · [Models and datasets](#models-and-datasets) · [Run the tests](#run-the-tests)
 
-Di terminal, jalankan perintah ini dari folder repositori:
+![Consulify home screen with camera and file upload options](docs/consulify-preview.webp)
 
-```powershell
-python app/test_rules.py
-python app/test_catalog.py
-python app/demo_rules.py --acne-level 1
-python app/demo_rules.py --acne-level 1 --pregnant
-```
+## Quick start
 
-Input kondisi pada demo terminal adalah **simulasi**. Produk yang digunakan
-secara default adalah katalog asli, bukan fixture fiktif. Untuk menguji fixture
-secara sengaja: `python app/demo_rules.py --fixtures`.
-
-## Menjalankan tampilan
-
-Untuk mencoba analisis foto asli pada Windows, pakai Python 3.12 dan
-jalankan perintah berikut dari PowerShell:
+On Windows, open PowerShell with Git and Python 3.12 installed. Check that
+`python --version` reports Python 3.12 before creating the virtual environment.
 
 ```powershell
 git clone https://github.com/DavidLauda/Consulify.git
@@ -37,80 +21,52 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run app/app.py --server.port 8502
 ```
 
-Di halaman aplikasi, buka menu mode dan pilih **Model lokal**, lalu klik
-**Terapkan**. Untuk mode **Simulasi** saja, cukup pasang `requirements.txt`.
+Open [http://127.0.0.1:8502](http://127.0.0.1:8502/) while the server is running. The interface is in Indonesian.
 
-Konfigurasi mengikat server ke `127.0.0.1`, menonaktifkan statistik penggunaan,
-dan membatasi foto 10 MB (10.000.000 byte). Buka `http://127.0.0.1:8502` pada laptop yang sama.
-File watcher dimatikan; setelah mengubah kode/model, hentikan dan jalankan ulang.
+1. In the mode menu at the top right, select **Model lokal** and click **Terapkan**.
+2. Click **Ambil foto** to use your camera or **Pilih foto** to upload a JPG or PNG up to 10 MB.
+3. Click **Lanjut**, answer the questionnaire, and select **Analisis**. Expand **Lihat foto dan detail analisis** to inspect the predictions. Click a product card to see its selection reason, sources, and eligible alternatives.
 
-Setelah memasang dependensi, kamu juga bisa menjalankan launcher PowerShell.
-Launcher memakai `.venv` proyek jika tersedia.
+The app starts in **Simulasi** mode. To try a repeatable scenario such as **Jerawat level tinggi**, keep that mode selected. It uses fixed analysis values and still runs the real recommendation rules against the catalog. If you only need simulation, install `requirements.txt` instead.
+
+## How it works
+
+1. **Check the photo.** Consulify checks its dimensions and brightness before analysis.
+2. **Run the models.** The local pipeline counts acne lesions, predicts a skin type, and measures the portion of the photo covered by predicted pigmentation masks.
+3. **Filter the catalog.** The rule engine uses the skin type from the questionnaire alongside the acne and pigmentation results. It checks product metadata and ingredients against the user's profile, including pregnancy, breastfeeding, sensitivity, and reported allergies.
+4. **Explain the result.** The app can show a cleanser, an optional treatment, a moisturizer, and a sunscreen. Product details show why an item was selected and link to its ingredient list and BPOM registration record.
+
+## Models and datasets
+
+| Bundled checkpoint | Model | Training dataset | Output |
+| --- | --- | --- | --- |
+| `acne.pt` | YOLO11n detection | [ACNE04](https://huggingface.co/datasets/Layered-Labs/ACNE04) | Bounding boxes, lesion count, and a project-defined level |
+| `skin_type.pt` | YOLO11n classification | [Oily, Dry and Normal Skin Types](https://www.kaggle.com/datasets/shakyadissanayake/oily-dry-and-normal-skin-types-dataset) | Dry, normal, or oily, with a confidence score |
+| `pigmentation.pt` | YOLO11n segmentation | `skin_care` | Pigmentation mask overlay and percentage of the full image |
+
+The [checkpoint notes](app/models/README.md) list the recorded validation metrics. Confidence thresholds and acne levels are defined in [model_config.json](app/model_config.json).
+
+## Catalog, privacy, and limitations
+
+- **Product sources.** The December 18, 2026 catalog snapshot contains 52 products, of which 51 passed the stored metadata checks. The app reads that snapshot. Per-product links let reviewers check the current BPOM record and the ingredient list published by the brand or retailer. See the [catalog and rule documentation](RULES_AND_SOURCES.md).
+- **Privacy.** In the local demo, face photos are processed in the Streamlit session's memory. The application does not write them to disk or upload them to an external service.
+- **Academic scope.** The photo checks cover size and brightness. The questionnaire covers combination skin, which is outside the classifier's three labels. The acne levels and pigmentation thresholds are project settings without clinical validation. Use the results as general skincare information. A product passing the filters carries no guarantee of individual suitability.
+
+## Run the tests
+
+From the repository root, after installing either requirements file:
 
 ```powershell
-.\run_demo.ps1
+.\.venv\Scripts\python.exe -m unittest app.test_rules app.test_catalog qa.test_pipeline
 ```
 
-Gunakan `-Port 8504` jika 8502 sedang dipakai.
+These tests cover the rule engine, catalog integration, and pipeline behavior. The [QA notes](qa/REPORT_JALUR_C.md) describe earlier browser checks using synthetic images.
 
-Unggah foto close-up dan isi enam pertanyaan. Tombol Analisis aktif setelah ada
-unggahan. Uji dengan skenario simulasi yang tersedia. Nomor/model tidak perlu
-diganti di kode untuk memicu jerawat tinggi atau flek.
+## Repository guide
 
-## Isi paket
-
-| File/folder | Kegunaan |
+| Location | Purpose |
 | --- | --- |
-| app/rules.py | Aturan, normalisasi bahan/alergi, seleksi, dan alasan penolakan |
-| app/products.csv | Katalog skincare dengan INCI, bukti BPOM, dan catatan tinjauan |
-| evidence/ | Bukti pencocokan tiap nomor dan daftar kandidat yang perlu ditinjau |
-| app/test_rules.py | Unit test, termasuk enam skenario guide dan edge cases |
-| app/test_catalog.py | Integrasi memakai katalog produk asli |
-| app/app.py | UI Streamlit lokal |
-| app/pipeline_dummy.py | Skenario simulasi tetap yang ditandai |
-| app/pipeline.py | Inferensi lokal; model hilang tidak berubah diam-diam ke dummy |
-| app/model_config.json | Confidence, batas jumlah lesi, kelas flek, cek kualitas |
-| run_demo.ps1 | Launcher PowerShell; memilih interpreter dan port demo |
-| RULES_AND_SOURCES.md | Sumber, asumsi, kontrak integrasi, dan batasan laporan |
-| qa/ | Screenshot, laporan pemeriksaan browser, dan tes kontrak pipeline |
-
-## Integrasi dengan Jalur A
-
-Mode **Model lokal** memuat `acne.pt`, `pigmentation.pt`, dan `skin_type.pt`
-dari `app/models/` dan menjalankan inferensi di CPU. Bagian detail analisis
-menampilkan kotak jerawat, mask kelas `Pigmentation` saat terdeteksi, serta
-prediksi tipe kulit dari foto. Jika model tipe kulit atau flek gagal dimuat,
-hasil terkait ditandai belum tersedia.
-
-Metadata ketiga checkpoint tercatat di [folder model](app/models/README.md).
-Ambang jumlah lesi mengikuti konfigurasi proyek hingga hasil kalibrasi Jalur A
-tersedia. Bobot yang dibundel ditujukan untuk demo akademik Consulify.
-
-## Uji dan presentasi
-
-Uji dasar B hanya memerlukan Python biasa. Tes pipeline perlu Pillow:
-
-```powershell
-python -m unittest discover -s app -p 'test_*.py' -v
-python qa/test_pipeline.py
-```
-
-Alur demo: unggah foto -> hasil simulasi -> centang hamil -> Analisis lagi ->
-treatment hilang dan peringatan muncul. Lanjutkan skenario jerawat level tinggi,
-alergi niacinamide, kulit sensitif, dan flek. Tunjukkan sumber BPOM/INCI jika
-penguji menanyakan alasan produk dipilih.
-
-Screenshot dalam qa memakai gambar sintetis **tanpa wajah**, untuk verifikasi
-alur dan layout saja. Ambil screenshot/rekaman baru dengan foto yang disetujui
-anggota serta model asli untuk demo akhir.
-
-Lolos filter berarti lolos aturan MVP yang terbatas, bukan jaminan aman secara
-medis. Konsentrasi, formulasi lengkap, interaksi obat, dan kecocokan individual
-belum dinilai oleh sistem. Baca RULES_AND_SOURCES.md sebelum menyusun klaim laporan.
-
-## Sisa integrasi kelompok
-
-- Jalur A: metrik pada data test dan `severity.csv`.
-- Bersama: tinjau kewajaran produk/aturan, uji 10–20 foto berizin secara lokal,
-  catat pengamatan kualitatif, atur ambang, dan rekam demo akhir.
-- Salin paket dan model ke laptop kedua. Jangan menyebarkan dataset/foto wajah.
+| [app/app.py](app/app.py) and [app/art](app/art) | Streamlit host and the browser interface |
+| [app/pipeline.py](app/pipeline.py) and [app/models](app/models) | Local inference and bundled checkpoints |
+| [app/rules.py](app/rules.py) | Product filters, ranking, and explanations |
+| [app/products.csv](app/products.csv) and [evidence](evidence) | Product catalog and source records |
