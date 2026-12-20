@@ -17,14 +17,20 @@ MAX_PHOTO_PIXELS = 20_000_000
 PRODUCT_FIELDS = ("name", "bpom", "bpom_checked_at", "bpom_registry_status",
                   "inci_source_url", "bpom_source_url")
 
-st.set_page_config(page_title="Consulify · Cek kulit", page_icon="🌼", layout="wide")
+ASSETS_DIR = Path(__file__).with_name("art")
+
+st.set_page_config(
+    page_title="Consulify · Cek kulit",
+    page_icon=str(ASSETS_DIR / "favicon.png"),
+    layout="wide",
+)
 st.html("""<style>
 [data-testid="stHeader"], [data-testid="stToolbar"] {display:none}
 [data-testid="stMainBlockContainer"] {padding:0; max-width:none}
 [data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"] {gap:0}
 iframe[title$=".skin_check"] {height:100vh!important;height:100dvh!important;display:block}
 </style>""")
-skin_check = declare_component("skin_check", path=Path(__file__).with_name("art"))
+skin_check = declare_component("skin_check", path=ASSETS_DIR)
 
 
 def read_photo(encoded):

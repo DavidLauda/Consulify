@@ -10,4 +10,5 @@ photos/
 *.jpg
 *.jpeg
 *.png
+!app/art/favicon.png
 !qa/*.png
